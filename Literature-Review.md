@@ -27,7 +27,7 @@ Anahtar Kelimeler: İşaret dili, sağır insanlar, makine öğrenimi, yapay zek
 
 ***
 
-# **2.Introduction**
+# **1.Introduction**
 
 According to the data of the World Health Organization (WHO), 466 million deaf people live worldwide. Unfortunately, only 10 percent of people who are deaf today have hearing aids.Therefore, sign language is of great importance for the deaf people. Using this language, they can communicate with the people they meet. We designed this project to make life easier for those with a high percentage (those without hearing aids). 
 
@@ -37,11 +37,11 @@ In the third section, the literature of previous projects is discussed. In the f
 
 
 ***
-# **3.Related Work**
+# **2.Related Work**
 
 There have been many studies on sign language in the past. We reviewed these studies, made improvements and tried to fix the shortcomings we found in our project. We will examine a few examples made in the past below.
 
-### **3.1 Real-Time Malaysian Sign Language Translation using Colour Segmentation and Neural Network [1]**
+### **2.1 Real-Time Malaysian Sign Language Translation using Colour Segmentation and Neural Network [1]**
 
 Recommended automatic sign language translators provide real time English translation of Malaysian SL. A wearable glove is used in combination with colors to help identify fingertips in the color spectrum of the camera.
 
@@ -49,7 +49,7 @@ This project focuses solely on finger typing, which takes different approaches r
 
 Finally, trained neural networks are used to describe signs to be translated into English.
 
-### **3.2 A real-time continuous gesture recognition system for sign language[2]**
+### **2.2 A real-time continuous gesture recognition system for sign language[2]**
 
 First, a motion input is detected and resolved, then the movement is analyzed according to four parameters: posture, position, orientation, and movement. 
 
@@ -58,7 +58,7 @@ The developers implemented a prototype system containing 250 word dictionaries a
 The accuracy obtained in this study is approximately 80.4%.
 
 
-### **3.3 A vision-based sign language recognition system using tied-mixture density HMM [3]**
+### **2.3 A vision-based sign language recognition system using tied-mixture density HMM [3]**
 
 In this project, a vision-based vocabulary Chinese sign language recognition (SLR) system is presented. The system consists of two modules.
 
@@ -68,7 +68,7 @@ In the last section, the Bound Mix Density Hidden Markov Models (TMDHMM) framewo
 
 The accuracy of this project reaches up to 92.5%.
 
-### **3.4 A Video Based Indian Sign Language Recognition System (INSLR) Using Wavelet Transform and Fuzzy Logic [4]**
+### **2.4 A Video Based Indian Sign Language Recognition System (INSLR) Using Wavelet Transform and Fuzzy Logic [4]**
 
 In this project, he proposes a simplified Video-Based Indic Sign Language Recognition System (INSLR), which combines various image processing techniques and computational intelligence techniques. Also a wavelet-based video segmentation technique is proposed that detects the shapes of many hand signs and head movements. The properties of hand gestures are understood using the image's feature vectors using elliptic Fourier annotations. 
 
@@ -80,7 +80,7 @@ The results of the tests show that 96% of the system is correct.
 ***
 
 
-# **4.Conclusion**
+# **3.Conclusion**
 
 As a result, many projects have been made and designed to make the lives of the 466 million deaf people around the world easier.
 Based on these projects, we decided to identify the deficiencies and make an easier and more understandable project. In this way, it will be ensured that deaf people without hearing aids can easily communicate with anyone they want using this project.
@@ -88,9 +88,10 @@ Based on these projects, we decided to identify the deficiencies and make an eas
 
 ***
 
-# **5.References**
+# **4.References**
 
-[1].Akmeliawati, R., Ooi, M. P. L., & Kuang, Y. C. (2007, May). Real-time Malaysian sign language translation using colour segmentation and neural network. In Instrumentation and Measurement Technology Conference Proceedings, 2007. IMTC 2007. IEEE (pp. 1-6). IEEE  https://ieeexplore.ieee.org/document/4258110
+[1].Akmeliawati, R., Ooi, M. P. L., & Kuang, Y. C. (2007, May). Real-time Malaysian sign language translation using colour segmentation and neural network. In Instrumentation and Measurement Technology Conference Proceedings, 2007. IMTC 2007. IEEE (pp. 1-6). IEEE
+https://ieeexplore.ieee.org/document/4258110
 
 [2] Liang, R. H., & Ouhyoung, M. (1998, April). A real-time continuous gesture recognition system for sign language. In Automatic Face and Gesture Recognition, 1998. Proceedings. Third IEEE International Conference on (pp. 558-567). IEEE.
 https://ieeexplore.ieee.org/document/671007/authors#authors
