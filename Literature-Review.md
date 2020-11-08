@@ -1,6 +1,11 @@
+                                            Sign Language Recognition with Machine Learning
+                                       Bersu OĞUZ - Öznur ÜSTÜNDAĞ - Batuhan BAYRAKTAR - Numan SÜME
+                                           201611042  - 201611061  - 201611007  - 201615047
+                                          Department of Computer Engineering, Çankaya University
+                                                       2 November 2020 / Version 1.0
 
-##                                              Sign Language Recognition With Machine Learning
-###                                                    30 October 2020 / Version 1.0
+***
+
 
 
 ### Abstract
