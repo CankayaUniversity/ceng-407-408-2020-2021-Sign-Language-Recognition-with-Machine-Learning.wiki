@@ -1,7 +1,7 @@
 
 
-                                             ## Sign Language Recognition With Machine Learning
-                                                    ##    30 October 2020 / Version 1.0
+##                                              Sign Language Recognition With Machine Learning
+                                                   30 October 2020 / Version 1.0
 
 
 ### **1.Abstract**
