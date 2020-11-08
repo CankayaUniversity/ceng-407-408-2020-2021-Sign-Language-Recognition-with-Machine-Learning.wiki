@@ -5,7 +5,7 @@
 **Contents of this Wiki Page:**
 * [Project Description](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sign-Language-Recognition-with-Machine-Learning/wiki/Project-Description)
 * [Group Members](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sign-Language-Recognition-with-Machine-Learning/wiki/Group-Members)
-* Project Work Plan
+* [Project Work Plan](https://docs.google.com/spreadsheets/d/1rX_jmvqSai6_rB593YvdSJgxmJ7Ksgx5kLegegDMtuU/edit?usp=sharing)
 * [Literature Review](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sign-Language-Recognition-with-Machine-Learning/wiki/Literature-Review)
 * [Project Web Page](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sign-Language-Recognition-with-Machine-Learning/wiki/Project-Web-Page)
 * [Software Requirements Specification (SRS)](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sign-Language-Recognition-with-Machine-Learning/wiki/Software-Requirements-Specification-(SRS))
