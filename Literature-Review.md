@@ -38,4 +38,69 @@ In the third section, the literature of previous projects is discussed. In the f
 
 ***
 # **3.Related Work**
-## **3.1 **
+
+There have been many studies on sign language in the past. We reviewed these studies, made improvements and tried to fix the shortcomings we found in our project. We will examine a few examples made in the past below.
+
+### **3.1 Real-Time Malaysian Sign Language Translation using Colour Segmentation and Neural Network [1]**
+
+Recommended automatic sign language translators provide real time English translation of Malaysian SL. A wearable glove is used in combination with colors to help identify fingertips in the color spectrum of the camera.
+
+This project focuses solely on finger typing, which takes different approaches respectively. The working process takes place in 4 stages; First read the frame, dissect the color, find the center of the image, and finally determine the result.
+
+Finally, trained neural networks are used to describe signs to be translated into English.
+
+### **3.2 A real-time continuous gesture recognition system for sign language[2]**
+
+First, a motion input is detected and resolved, then the movement is analyzed according to four parameters: posture, position, orientation, and movement. 
+
+The developers implemented a prototype system containing 250 word dictionaries and collected 196 training sentences in Taiwan Sign Language (TWL) This system uses hidden Markov models (HMMs) for 51 basic postures, 6 orientations and 8 motion principles. 
+
+The accuracy obtained in this study is approximately 80.4%.
+
+
+### **3.3 A vision-based sign language recognition system using tied-mixture density HMM [3]**
+
+In this project, a vision-based vocabulary Chinese sign language recognition (SLR) system is presented. The system consists of two modules.
+
+In the first module, hand sensing, background extraction and pupil detection techniques are significantly combined in order to be able to show the movements exactly with the help of suitable colored gloves in every environment. Principal component analysis (PCA) is used to further interpret finger features.
+
+In the last section, the Bound Mix Density Hidden Markov Models (TMDHMM) framework for SLR is proposed.
+
+The accuracy of this project reaches up to 92.5%.
+
+### **3.4 A Video Based Indian Sign Language Recognition System (INSLR) Using Wavelet Transform and Fuzzy Logic [4]**
+
+In this project, he proposes a simplified Video-Based Indic Sign Language Recognition System (INSLR), which combines various image processing techniques and computational intelligence techniques. Also a wavelet-based video segmentation technique is proposed that detects the shapes of many hand signs and head movements. The properties of hand gestures are understood using the image's feature vectors using elliptic Fourier annotations. 
+
+Finally, the INSLR system uses a sound system to play the recognized movements along with the text output. The system was tested by 10 different programmers using a data set consisting of 80 words and sentences. 
+
+The results of the tests show that 96% of the system is correct.
+
+
+***
+
+
+# **4.Conclusion**
+
+As a result, many projects have been made and designed to make the lives of the 466 million deaf people around the world easier.
+Based on these projects, we decided to identify the deficiencies and make an easier and more understandable project. In this way, it will be ensured that deaf people without hearing aids can easily communicate with anyone they want using this project.
+
+
+***
+
+# **5.References**
+
+[1].Akmeliawati, R., Ooi, M. P. L., & Kuang, Y. C. (2007, May). Real-time Malaysian sign language translation using colour segmentation and neural network. In Instrumentation and Measurement Technology Conference Proceedings, 2007. IMTC 2007. IEEE (pp. 1-6). IEEE  https://ieeexplore.ieee.org/document/4258110
+
+[2] Liang, R. H., & Ouhyoung, M. (1998, April). A real-time continuous gesture recognition system for sign language. In Automatic Face and Gesture Recognition, 1998. Proceedings. Third IEEE International Conference on (pp. 558-567). IEEE.
+https://ieeexplore.ieee.org/document/671007/authors#authors
+
+[3]Zhang, L. G., Chen, Y., Fang, G., Chen, X., & Gao, W. (2004, October). A vision-based sign language recognition system using tied-mixture density HMM. In Proceedings of the 6th international conference on Multimodal interfaces (pp. 198- 204). ACM https://www.researchgate.net/publication/221052241_A_vision-based_sign_language_recognition_system_using_tied-mixture_density_HMM
+
+[4] Kishore, P. V. V., & Kumar, P. R. (2012). A video based Indian Sign Language Recognition System (INSLR) using wavelet transform and fuzzy logic. International Journal of Engineering and Technology, 4(5),537.
+https://www.researchgate.net/publication/269839692_A_Video_Based_Indian_Sign_Language_Recognition_System_INSLR_Using_Wavelet_Transform_and_Fuzzy_Logic
+
+
+***
+
+
