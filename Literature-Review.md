@@ -10,20 +10,10 @@
 
 # **Abstract**
 
-As the number of people with deaf people increases, sign language becomes more common and becomes a language that society should learn. This project is a project that aims to understand and communicate with the deaf people . 
-
+After the 2010s, technological developments focused on artificial intelligence and machine learning. Despite this, technologies which helps people with disabilities have not improved as much as other technologies. They should have same oppurtunity with other people. This project aims to bring deaf people closer to other people. Sign language is very important for communication. According to project, Deaf people use that application to translate what they want to say to English or Turkish. In addition to that, people who need to communicate with deaf people also want that translation. The other usage of that technology is easy writing like what assistans do. Using sign language, user can easily sent messages.
 In order to help programmers, videos explaining how the project works, open source code and libraries used are shared in the literature. This article aims to summarize the literature and research of previous projects that were the subject of this project. We also examine machine learning and artificial intelligence science literature to evaluate how to work in this field.
 
 Keywords: Sign language, deaf people, machine learning , artificial intelligence 
-
-***
-# **Öz**
-
-Sağır olanların sayısı arttıkça işaret dili daha yaygın hale geliyor ve toplumun öğrenmesi gereken bir dil haline geliyor. Bu proje, sağır insanları anlamayı ve onlarla iletişim kurmayı amaçlayan bir projedir.
-
-Programcılara yardımcı olmak amacıyla literatürde projenin nasıl çalıştığını anlatan videolar, açık kaynak kodu ve kullanılan kütüphaneler paylaşılmıştır. Bu makale, bu projenin konusu olan önceki projelerin literatürünü ve araştırmalarını özetlemeyi amaçlamaktadır. Bu alanda nasıl çalışılacağını değerlendirmek için makine öğrenimi ve yapay zeka bilimi literatürünü de inceliyoruz.
-
-Anahtar Kelimeler: İşaret dili, sağır insanlar, makine öğrenimi, yapay zeka
 
 ***
 
