@@ -13,8 +13,12 @@
 * [Öz](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sign-Language-Recognition-with-Machine-Learning/wiki/Literature-Review#Öz)
 * [Introduction](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sign-Language-Recognition-with-Machine-Learning/wiki/Literature-Review#1introduction)
 * [Related Work](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sign-Language-Recognition-with-Machine-Learning/wiki/Literature-Review#2related-work) 
-  * [Related Work](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sign-Language-Recognition-with-Machine-Learning/wiki/Literature-Review#2related-work)
-  * [Related Work](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sign-Language-Recognition-with-Machine-Learning/wiki/Literature-Review#2related-work)
+  * [Real-Time Malaysian Sign Language Translation using Colour Segmentation and Neural Network](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sign-Language-Recognition-with-Machine-Learning/wiki/Literature-Review/_edit#21-real-time-malaysian-sign-language-translation-using-colour-segmentation-and-neural-network1)
+  * [A real-time continuous gesture recognition system for sign language](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sign-Language-Recognition-with-Machine-Learning/wiki/Literature-Review/_edit#22-a-real-time-continuous-gesture-recognition-system-for-sign-language2)
+  * [A vision-based sign language recognition system using tied-mixture density HMM](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sign-Language-Recognition-with-Machine-Learning/wiki/Literature-Review/_edit#23-a-vision-based-sign-language-recognition-system-using-tied-mixture-density-hmm-3)
+  * [A Video-Based Indian Sign Language Recognition System (INSLR) Using Wavelet Transform and Fuzzy Logic](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sign-Language-Recognition-with-Machine-Learning/wiki/Literature-Review/_edit#24-a-video-based-indian-sign-language-recognition-system-inslr-using-wavelet-transform-and-fuzzy-logic-4)
+
+
 * [Sign Language Translator Using Machine Learning](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sign-Language-Recognition-with-Machine-Learning/wiki/Literature-Review#3sign-language-translator-using-machine-learning)
 * [Conclusion](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sign-Language-Recognition-with-Machine-Learning/wiki/Literature-Review#4conclusion)
 * [References](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sign-Language-Recognition-with-Machine-Learning/wiki/Literature-Review#5references)
@@ -54,7 +58,7 @@ In the next section, the literature of previous projects is discussed. In the fo
 
 The traditional way to prevent this issue is to use a mechanical tool for ears to improve the sound of the environment for deaf people. However, these devices only increase the sound, for totally deaf people this sort of device is not useful. There have been many studies on sign language in the past. We reviewed these studies, made improvements, and tried to fix the shortcomings we found in our project. We will examine a few examples made in the past below.
 
-### **2.1 Real-Time Malaysian Sign Language Translation using Colour Segmentation and Neural Network [1]**
+### **2.1 Real-Time Malaysian Sign Language Translation using Colour Segmentation and Neural Network[1]**
 
 Recommended automatic sign language translators provide a real-time English translation of Malaysian SL. A wearable glove is used in combination with colors to help identify fingertips in the color spectrum of the camera.
 
@@ -71,7 +75,7 @@ The developers implemented a prototype system containing 250 word dictionaries a
 The accuracy obtained in this study is approximately 80.4%.
 
 
-### **2.3 A vision-based sign language recognition system using tied-mixture density HMM [3]**
+### **2.3 A vision-based sign language recognition system using tied-mixture density HMM[3]**
 
 In this project, a vision-based vocabulary Chinese sign language recognition (SLR) system is presented. The system consists of two modules.
 
@@ -81,7 +85,7 @@ In the last section, the Bound Mix Density Hidden Markov Models (TMDHMM) framewo
 
 The accuracy of this project reaches up to 92.5%.
 
-### **2.4 A Video-Based Indian Sign Language Recognition System (INSLR) Using Wavelet Transform and Fuzzy Logic [4]**
+### **2.4 A Video-Based Indian Sign Language Recognition System (INSLR) Using Wavelet Transform and Fuzzy Logic[4]**
 
 In this project, he proposes a simplified Video-Based Indic Sign Language Recognition System (INSLR), which combines various image processing techniques and computational intelligence techniques. Also, a wavelet-based video segmentation technique is proposed that detects the shapes of many hand signs and head movements. The properties of hand gestures are understood using the image's feature vectors using elliptic Fourier annotations. 
 
