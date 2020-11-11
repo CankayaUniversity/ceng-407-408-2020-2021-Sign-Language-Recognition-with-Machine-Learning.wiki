@@ -7,6 +7,19 @@
 
 ***
 
+# **Table of Contents**
+
+* [Abstract](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sign-Language-Recognition-with-Machine-Learning/wiki/Literature-Review#abstract)
+* [Öz](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sign-Language-Recognition-with-Machine-Learning/wiki/Literature-Review#oz)
+* [Introduction](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sign-Language-Recognition-with-Machine-Learning/wiki/Literature-Review#1introduction)
+* [Related Work](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sign-Language-Recognition-with-Machine-Learning/wiki/Literature-Review#2related-work)
+* [Sign Language Translator Using Machine Learning](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sign-Language-Recognition-with-Machine-Learning/wiki/Literature-Review#3sign-language-translator-using-machine-learning)
+* [Conclusion](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sign-Language-Recognition-with-Machine-Learning/wiki/Literature-Review#4conclusion)
+* [References](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sign-Language-Recognition-with-Machine-Learning/wiki/Literature-Review#5references)
+
+
+
+***
 
 # **Abstract**
 
@@ -16,7 +29,7 @@ In order to help programmers, videos explaining how the project works, open-sour
 Keywords: Sign language, deaf people, machine learning, artificial intelligence 
 
 ***	
-# **Öz**	
+# **Oz**	
 
 2010'lu yıllardan sonra teknolojik gelişmeler yapay zeka ve makina öğrenmesi alanlarında yoğunlaştı. Buna rağmen engelli insanlar için yapılan gelişmeler diğer gelişmelerin yanında eksik kaldı. Engelli insanlar da diğer insanlarla aynı fırsatlara eşit olmalıdır. Bu proje duyma engelli insanlarla diğer insanları daha çok yakınlaştırmayı amaçlar. Bu iletişim için de işaret dili büyük önem arz etmektedir. Bu projeye göre duyma engelli insanlar, uygulamayı kullanarak anlatmak istedikleri şeyleri işaret dilinden Türkçe'ye veya İngilizce'ye çevirebilirler. Buna ek olarak duyma engelli birisiyle iletişim kurmak istediğinde diğer insanlar da bu uygulamayı kullanarak onlara işaret dili tercümesini gösterebilirler. Bu uygulamanın diğer bir kullanım alanı da sesli asistanlar gibi çalışır. Nasıl sesli asistan kullanarak hızlı mesaj yazabiliyorsak, aynı şekilde işaret dili kullanarak da aynı işlemi gerçekleştirebiliriz.
 Programcılara yardımcı olmak amacıyla literatürde projenin nasıl çalıştığını anlatan videolar, açık kaynak kodu ve kullanılan kütüphaneler paylaşılmıştır. Bu makale, bu projenin konusu olan önceki projelerin literatürünü ve araştırmalarını özetlemeyi amaçlamaktadır. Bu alanda nasıl çalışılacağını değerlendirmek için makine öğrenimi ve yapay zeka bilimi literatürünü de inceliyoruz.	
@@ -25,7 +38,7 @@ Anahtar Kelimeler: İşaret dili, sağır insanlar, makine öğrenimi, yapay zek
 
 ***
 
-# **1.Introduction**
+# **1. Introduction**
 
 According to the data of the World Health Organization (WHO), 466 million deaf people live worldwide and more than 3 million of them living in Turkey. Unfortunately, only 10 percent of people who are deaf today have hearing aids. Also, some of the people can not hear totally and hearing aids can not help them. Therefore, sign language is of great importance for deaf people. Using this language, they can communicate with the people they meet. We designed this project to make life easier for those with a high percentage (those without hearing aids). 
 
@@ -35,7 +48,7 @@ In the next section, the literature of previous projects is discussed. In the fo
 
 
 ***
-# **2.Related Work**
+# **2. Related Work**
 
 The traditional way to prevent this issue is to use a mechanical tool for ears to improve the sound of the environment for deaf people. However, these devices only increase the sound, for totally deaf people this sort of device is not useful. There have been many studies on sign language in the past. We reviewed these studies, made improvements, and tried to fix the shortcomings we found in our project. We will examine a few examples made in the past below.
 
@@ -76,7 +89,7 @@ The results of the tests show that 96% of the system is correct.
 
 ***
 
-# **3.Sign Language Translator Using Machine Learning**
+# **3. Sign Language Translator Using Machine Learning**
 
 According to research which was done in 2017, There is currently more than 3 million people have been suffering from deafness. Previous works work in English and translate word by word to text. Also, one of the project use gloves to recognize. These are not useful and efficient in real life. Translating word by word does not make sentences and it is hard to understand for people. Besides, people can not carry gloves all the time. People need a real-time translator to sign language to human languages. In addition to that, there is not any study in Turkey. In this project we want that solve this problem. Deaf people can use applications, which in their mobile phone, to communicate with other people. In addition to that, their relatives also want to translate human languages to sign language. To do this, people can use it with video or using the front camera of the mobile phone. Application translate it to writing and using voice assistants, other people can hear what deaf people sign. Another application area is similar to the voice assistant. While preparing some food or walking in the rain, writing text messages is very difficult. People use voice assistants at these times. Deaf people haven't that opportunity. To give them that chance, this application can be used as an assistant. Lastly, for online videos, movies, series, or tv shows, there exist subtitles but some people may want to sign language translation. 
 
@@ -86,7 +99,7 @@ According to research which was done in 2017, There is currently more than 3 mil
 ***
 
 
-# **4.Conclusion**
+# **4. Conclusion**
 
 As a result, some projects have been made and designed to make life easy for 466 million deaf people around the world. There are not many applications for a sign language translator. The ones that exist could not use efficiently in real life. 
 Based on these projects, we decided to identify the deficiencies and make an easier and more understandable project. Our project has been approaching issues in a different way. In this way, it will be ensured that deaf people without hearing aids can easily communicate with anyone they want to use this project.
@@ -96,7 +109,7 @@ Based on these projects, we decided to identify the deficiencies and make an eas
 
 ***
 
-# **5.References**
+# **5. References**
 
 [1].Akmeliawati, R., Ooi, M. P. L., & Kuang, Y. C. (2007, May). Real-time Malaysian sign language translation using color segmentation and neural network. In Instrumentation and Measurement Technology Conference Proceedings, 2007. IMTC 2007. IEEE (pp. 1-6). IEEE
 https://ieeexplore.ieee.org/document/4258110
