@@ -27,11 +27,11 @@ Anahtar Kelimeler: İşaret dili, sağır insanlar, makine öğrenimi, yapay zek
 
 # **1.Introduction**
 
-According to the data of the World Health Organization (WHO), 466 million deaf people live worldwide. Unfortunately, only 10 percent of people who are deaf today have hearing aids.Therefore, sign language is of great importance for the deaf people. Using this language, they can communicate with the people they meet. We designed this project to make life easier for those with a high percentage (those without hearing aids). 
+According to the data of the World Health Organization (WHO), 466 million deaf people live worldwide and more than 3 million of them living in Turkey. Unfortunately, only 10 percent of people who are deaf today have hearing aids. Also some of the people can not hear totally and hearing aids can not help them. Therefore, sign language is of great importance for the deaf people. Using this language, they can communicate with the people they meet. We designed this project to make life easier for those with a high percentage (those without hearing aids). 
 
 We examined how existing projects work and what they benefit from. In addition, our literature research enabled us to identify gaps in the current literature. These shortcomings will contribute to the later stages of the project.
 
-In the third section, the literature of previous projects is discussed. In the fourth part, we explain and conclude the contribution of the literature of the projects to us.
+In the next section, the literature of previous projects is discussed. In the forth section, we compare our project and previous projects. We mention avantages of our project according to previous work. In the fifth part, we explain and conclude the contribution of the literature of the projects to us.
 
 
 ***
@@ -78,7 +78,7 @@ The results of the tests show that 96% of the system is correct.
 
 # **3.Sign Language Translator Using Machine Learning**
 
-According to research which was done in 2017, There is currently more than 3 million people has been suffering from deafness. Previous works work in English and translate word by word to text. Also, one of the project use gloves to recognation. These are not useful in real-life. People needs real-time translator to sign language to human languages. In addition to that there is not any study in Turkey. In this project we want that solve this problem. Deaf people can use application which in their mobile phone to communicate other people. In addition to that, their relatives also want to translate human languages to sign language. To do this, people can use it with video or using front camera of mobile phone. Application translate it to writing and using voice assistants, other people can hear what deaf people sign. Other application area is similar to voice assistant. While preparing some food or walking under the rain, writing text messages is very difficult. People use voice assistants on this times. Deaf people haven't that opportunity. To give them that chance, this application can be used as assistant. Lastly, for the online videos, movies, series or tv shows, there exists subtitles but some people may want sign language translation. 
+According to research which was done in 2017, There is currently more than 3 million people has been suffering from deafness. Previous works work in English and translate word by word to text. Also, one of the project use gloves to recognation. These are not useful and efficient in real life. Translating word by word does not make sentences and it is hard to understand for people. Besides, people can not carry gloves all the time. People needs real-time translator to sign language to human languages. In addition to that there is not any study in Turkey. In this project we want that solve this problem. Deaf people can use application, which in their mobile phone, to communicate other people. In addition to that, their relatives also want to translate human languages to sign language. To do this, people can use it with video or using front camera of mobile phone. Application translate it to writing and using voice assistants, other people can hear what deaf people sign. Other application area is similar to voice assistant. While preparing some food or walking under the rain, writing text messages is very difficult. People use voice assistants on this times. Deaf people haven't that opportunity. To give them that chance, this application can be used as assistant. Lastly, for the online videos, movies, series or tv shows, there exists subtitles but some people may want sign language translation. 
 
   
 
@@ -88,8 +88,10 @@ According to research which was done in 2017, There is currently more than 3 mil
 
 # **4.Conclusion**
 
-As a result, many projects have been made and designed to make the lives of the 466 million deaf people around the world easier.
-Based on these projects, we decided to identify the deficiencies and make an easier and more understandable project. In this way, it will be ensured that deaf people without hearing aids can easily communicate with anyone they want using this project.
+As a result, some projects have been made and designed to make the live easy for 466 million deaf people around the world. There are not many applicatication on sign language translator. The ones that exist could not use efficiently in real life. 
+Based on these projects, we decided to identify the deficiencies and make an easier and more understandable project. Our project has been approaching issue in a different way. In this way, it will be ensured that deaf people without hearing aids can easily communicate with anyone they want to use this project.
+
+
 
 
 ***
