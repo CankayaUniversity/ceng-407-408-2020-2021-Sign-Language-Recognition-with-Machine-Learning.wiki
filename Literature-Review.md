@@ -37,7 +37,7 @@ In the third section, the literature of previous projects is discussed. In the f
 ***
 # **2.Related Work**
 
-There have been many studies on sign language in the past. We reviewed these studies, made improvements and tried to fix the shortcomings we found in our project. We will examine a few examples made in the past below.
+The traditional way to prevent this issue is use to mechanical tool for ears to improve the sound of environment for deaf people. However, these devices only increases the sound, for totally deaf people this sort of devices are not useful. There have been many studies on sign language in the past. We reviewed these studies, made improvements and tried to fix the shortcomings we found in our project. We will examine a few examples made in the past below.
 
 ### **2.1 Real-Time Malaysian Sign Language Translation using Colour Segmentation and Neural Network [1]**
 
@@ -74,11 +74,19 @@ Finally, the INSLR system uses a sound system to play the recognized movements a
 
 The results of the tests show that 96% of the system is correct.
 
+***
+
+# **3.Sign Language Translator Using Machine Learning**
+
+According to research which was done in 2017, There is currently more than 3 million people has been suffering from deafness. Previous works work in English and translate word by word to text. Also, one of the project use gloves to recognation. These are not useful in real-life. People needs real-time translator to sign language to human languages. In addition to that there is not any study in Turkey. In this project we want that solve this problem. Deaf people can use application which in their mobile phone to communicate other people. In addition to that, their relatives also want to translate human languages to sign language. To do this, people can use it with video or using front camera of mobile phone. Application translate it to writing and using voice assistants, other people can hear what deaf people sign. Other application area is similar to voice assistant. While preparing some food or walking under the rain, writing text messages is very difficult. People use voice assistants on this times. Deaf people haven't that opportunity. To give them that chance, this application can be used as assistant. Lastly, for the online videos, movies, series or tv shows, there exists subtitles but some people may want sign language translation. 
+
+  
+
 
 ***
 
 
-# **3.Conclusion**
+# **4.Conclusion**
 
 As a result, many projects have been made and designed to make the lives of the 466 million deaf people around the world easier.
 Based on these projects, we decided to identify the deficiencies and make an easier and more understandable project. In this way, it will be ensured that deaf people without hearing aids can easily communicate with anyone they want using this project.
@@ -86,7 +94,7 @@ Based on these projects, we decided to identify the deficiencies and make an eas
 
 ***
 
-# **4.References**
+# **5.References**
 
 [1].Akmeliawati, R., Ooi, M. P. L., & Kuang, Y. C. (2007, May). Real-time Malaysian sign language translation using colour segmentation and neural network. In Instrumentation and Measurement Technology Conference Proceedings, 2007. IMTC 2007. IEEE (pp. 1-6). IEEE
 https://ieeexplore.ieee.org/document/4258110
