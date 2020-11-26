@@ -68,30 +68,32 @@ Finally, trained neural networks are used to describe signs to be translated int
 
 ### **2.2 A real-time continuous gesture recognition system for sign language[2]**
 
-First, a motion input is detected and resolved, then the movement is analyzed according to four parameters: posture, position, orientation, and movement. 
+First, a motion input is detected and analyzed, then motion is analyzed according to four parameters: stance, position, orientation, and motion.
 
-The developers implemented a prototype system containing 250 word dictionaries and collected 196 training sentences in Taiwan Sign Language (TWL) This system uses hidden Markov models (HMMs) for 51 basic postures, 6 orientations, and 8 motion principles. 
+The developers implemented a prototype system with a 250-word dictionary and collected 196 educational phrases in Taiwanese Sign Language (TWL). This system uses hidden Markov models (HMMs) for 51 basic postures, 6 orientations, and 8 motion principles.
 
-The accuracy obtained in this study is approximately 80.4%.
+The accuracy rate obtained in this study is approximately 80.4%.
 
 
 ### **2.3 A vision-based sign language recognition system using tied-mixture density HMM[3]**
 
-In this project, a vision-based vocabulary Chinese sign language recognition (SLR) system is presented. The system consists of two modules.
+In this project, a vision-based vocabulary Chinese sign language recognition (SLR) system is presented.The system consists of two parts.
 
-In the first module, hand sensing, background extraction, and pupil detection techniques are significantly combined in order to be able to show the movements exactly with the help of suitable colored gloves in every environment. Principal component analysis (PCA) is used to further interpret finger features.
+In the first part, hand sensing, background subtraction and pupil detection techniques are largely combined to show the movements in different environments with the help of appropriate colored gloves.Principal component analysis (PCA) is used to interpret finger features in more detail.
 
 In the last section, the Bound Mix Density Hidden Markov Models (TMDHMM) framework for SLR is proposed.
 
 The accuracy of this project reaches up to 92.5%.
 
+
 ### **2.4 A Video-Based Indian Sign Language Recognition System (INSLR) Using Wavelet Transform and Fuzzy Logic[4]**
 
-In this project, he proposes a simplified Video-Based Indic Sign Language Recognition System (INSLR), which combines various image processing techniques and computational intelligence techniques. Also, a wavelet-based video segmentation technique is proposed that detects the shapes of many hand signs and head movements. The properties of hand gestures are understood using the image's feature vectors using elliptic Fourier annotations. 
+In this project, a simplified Video-Based Indian Sign Language Recognition System (INSLR) has been designed using a combination of various image processing techniques and computational intelligence techniques. At the same time, a wavelet-based video segmentation technique is used that detects many hand signals and head movements. The properties of hand gestures are understood using the feature vectors of the image using elliptical Fourier annotations.
 
-Finally, the INSLR system uses a sound system to play the recognized movements along with the text output. The system was tested by 10 different programmers using a data set consisting of 80 words and sentences. 
+Finally, the INSLR system uses a sound system to play recognized movements along with text output. The system was tested by 10 different programmers using a data set of 80 words and sentences.
 
-The results of the tests show that 96% of the system is correct.
+It shows that it is 96% correct according to the results of the tests.
+
 
 ***
 
@@ -101,14 +103,12 @@ According to research which was done in 2017, There is currently more than 3 mil
 
   
 
-
 ***
 
 
 # **4. Conclusion**
 
-As a result, some projects have been made and designed to make life easy for 466 million deaf people around the world. There are not many applications for a sign language translator. The ones that exist could not use efficiently in real life. 
-Based on these projects, we decided to identify the deficiencies and make an easier and more understandable project. Our project has been approaching issues in a different way. In this way, it will be ensured that deaf people without hearing aids can easily communicate with anyone they want to use this project.
+As a result, some projects have  been carried out and designed to make life easy for 466 million deaf people around the world. There are not many applications for a sign language translator. The ones that exist could not use efficiently in real life. Based on these projects, we decided to identify the deficiencies and make an easier and more understandable project. Our project has been approaching issues in a different way. In this way, it will be ensured that deaf people without hearing aids can easily communicate with anyone they want to use this project.
 
 
 
