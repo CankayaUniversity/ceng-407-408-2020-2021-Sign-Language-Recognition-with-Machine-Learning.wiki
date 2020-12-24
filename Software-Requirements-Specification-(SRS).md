@@ -5,7 +5,7 @@ The first version of this document was prepared on 11 November 2020 in accordanc
 
 ***
 
-**# Preface**
+# **Preface**
 
 This document contains the sign language recognition with machine learning (SLRWML) Software Requirements Specification (SRS), a project that aims to facilitate communication with deaf people in a web-based environment and enable us to understand them better.
 
@@ -15,16 +15,16 @@ SLRWML SRS has been prepared according to IEEE STD 830-1998, Recommended Practic
 ***
 
 
-**# 1.	Introduction**
+# **1.	Introduction**
 
 The following subsections are an overview of the entire “Software Requirements Specification” (SRS) document.
 
-**## 1.1  Purpose**
+## **1.1  Purpose**
 
 This document has been prepared to explain briefly what is the “Sign Language Recognition with Machine Learning” and why it will be implemented. The required information will be investigated in subsections.
 
 
-**## 1.2  Scope**
+## **1.2  Scope**
 
 The sign language has been being used by the people who suffer from hearing loss. These people express themselves with a specific type of language which is called “Sign Language”.[1] The sign language is like the other languages, each region has its own specific sign language like normal language. The common thing in sign language is that; each expression is stated with fingers and some arm movement.
 
@@ -41,19 +41,19 @@ The objectives of the project are:
 •	To generate meaningful sentences rather than putting all words side by side.
 •	To store user's type of speaking and understand words easily from personel speaking
 
-**## 1.3  Definitions, Abbreviations, Acronyms**
+## **1.3  Definitions, Abbreviations, Acronyms**
 
 AI	Artificial Intelligence
 ML	Machine Learning
 SLRWML	Sign Language Recognition with Machine Learning
 
 
-**## 1.4	References**
+## **1.4 References**
 
 [1] “https://tr.wikipedia.org/wiki/İşaret_dili (Last Access : 30 November 2020)”
 
 
-**## 1.5  Overview**
+##  **1.5  Overview**
 
 This document had been prepared to give clear information about the software that converts sign language to written language. This document includes all technical detail and required specification for this purpose.
 
@@ -61,11 +61,11 @@ This document had been prepared to give clear information about the software tha
 ***
 
 
-**# 2.	Overall Description**
+#  **2.	Overall Description**
 
 This section describes the requirements for SLRWML. To be easy to understand, this part of the SRS provides a basis for requirements. The detail definitions are mentioned in chapter 3.
 
-**## 2.1  Product Perspective**
+## **2.1  Product Perspective**
 
 SLRWML is an application that has both a web interface and an app interface.
 **### 2.1.1 External System Interfaces**
