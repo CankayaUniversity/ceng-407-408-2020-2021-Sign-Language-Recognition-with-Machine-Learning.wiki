@@ -36,9 +36,13 @@ The software that will be prepared may use the dataset that is available on the 
 The objectives of the project are:
 
 •	To convert the sign language that is perceived by camera to written language.
+
 •	To do conversion as much as faster.
+
 •	To do conversion truly,namely, it has to ignore expression not related with sign language-gestures-
+
 •	To generate meaningful sentences rather than putting all words side by side.
+
 •	To store user's type of speaking and understand words easily from personel speaking
 
 ## **1.3  Definitions, Abbreviations, Acronyms**
