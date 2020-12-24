@@ -1,4 +1,4 @@
-#** Change History**
+# ** Change History**
 
 The first version of this document was prepared on 11 November 2020 in accordance with IEEE standards.
 
@@ -210,6 +210,7 @@ Users must have a mobile device for using the application. Applications must be 
 **# 4.	References**
 
 [1]	“https://standards.ieee.org/standard/830-1998.html“
+
 [2]	“https://www.cse.msu.edu/~cse870/IEEEXplore-SRS-template.pdf”
 
 
