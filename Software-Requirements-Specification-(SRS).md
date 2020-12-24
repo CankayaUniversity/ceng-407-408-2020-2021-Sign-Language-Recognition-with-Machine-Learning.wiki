@@ -1,5 +1,5 @@
-                                        Sign Language Recognition with Machine Learning
-                                           Software Requirements Specification (SRS)
+                                            Sign Language Recognition with Machine Learning
+                                              Software Requirements Specification (SRS)
                                        Bersu OĞUZ - Öznur ÜSTÜNDAĞ - Batuhan BAYRAKTAR - Numan SÜME
                                      {201611042,201611061,201611007,201615047}@student.cankaya.edu.tr
 
