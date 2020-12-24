@@ -68,11 +68,11 @@ This section describes the requirements for SLRWML. To be easy to understand, th
 ## **2.1  Product Perspective**
 
 SLRWML is an application that has both a web interface and an app interface.
-**### 2.1.1 External System Interfaces**
+### **2.1.1 External System Interfaces**
 
 Since SLRWML is an independent system, there is no system interface with any other system.
 
-**### 2.1.2 User Interfaces**
+### **2.1.2 User Interfaces**
 
  SLRWML has 1 user, but there are 2 different interfaces according to the users' request.
 
@@ -82,7 +82,7 @@ The user interface is designed for everyone. Therefore, the interface should be 
 Translation from Text to Image Interface
 The user interface is designed for everyone. There is a text box in this interface where you can enter text. At the top is a screen that translates the entry in this text box into sign language.
 
-**### 2.1.3 Hardware Interfaces**
+### **2.1.3 Hardware Interfaces**
 
 **Server Side**
 
@@ -92,7 +92,7 @@ The PC will have a 64 bit architecture. The computer will have a hard disk large
 
 Any phone or personal computer that can support any Windows environment with mouse support or run on android devices is acceptable.
 
-**### 2.1.4 Software Interfaces**
+### **2.1.4 Software Interfaces**
 
 **Server Side**
 
@@ -102,15 +102,15 @@ The developed application will be accessed using a web browser or by downloading
 
 The required software product on the client side is an internet browser that supports at least HTML version 3.2, java enabled, camera enabled and any operating system that can run browsers.
 
-**### 2.1.5 Communication Interfaces**
+### **2.1.5 Communication Interfaces**
 
 The default communication protocol for data transmission between server and the client is Transmission Control Protocol/ Internet Protocol (TCP/IP). At the upper level Hyper Text Transfer Protocol (HTTP, default port=80) will be used for communication between the web server and client.
 
-**### 2.1.6 Memory Constraints**
+### **2.1.6 Memory Constraints**
 
 SLWML will not use any additional resources. User's computer running the web browser or android phone must have enough physical memory to run this program.
 
-**### 2.1.7 Operations**
+### **2.1.7 Operations**
 
 The SLRWML operations that users need are explained below.
 
@@ -120,26 +120,26 @@ The SLRWML operations that users need are explained below.
 
 • On the text-to-image translation page, users type the word they want to tell in the text box. Then, the sign language equivalent of this word is projected as an animation on the display screen.
 
-**## 2.2  Product Functions**
+## **2.2  Product Functions**
 
 The system has 1 different function for 1 different user group:
 User: Chooses what kind of translate he wants to do, then writes or displays the inputs requested by the system.
 
 
-**## 2.3  User Characteristics**
+## **2.3  User Characteristics**
 
 There will be 1 types of users: 
 User: The user must have a smartphone or web browser with an internet connection in order to use the SLRWML website. It also needs an android phone with internet connection in order to use SLRWML's application.
 
-**## 2.4  Constraints**
+## **2.4  Constraints**
 
 The size of the hard disk should be close to 1000 data that the system wants to keep in memory.
 
-**## 2.5	Assumptions and Dependencies**
+## **2.5 Assumptions and Dependencies**
 
 Each user will have the appropriate hardware and software configuration specified in sections 2.1.3, 2.1.4, 2.1.5.
 
-**## 2.6	Apportioning of Requirements**
+## **2.6 Apportioning of Requirements**
 
 Language usage requirements such as server type, communication type and secure connection should be determined. The problems that the user will experience in the application should be determined and appropriate solutions should be produced for them. 
 
@@ -147,44 +147,44 @@ Language usage requirements such as server type, communication type and secure c
 ***
 
 
-**# 3.	Specific Requirements**
+# **3.	Specific Requirements**
 
 
-**## 3.1  External Interface Requirements**
+## **3.1  External Interface Requirements**
 
 There are no external interfaces for this system. 
 
-**## 3.2  Functional Requirements**
+## **3.2  Functional Requirements**
 
 Assuming there is a pre-existing database of Turkish word and sign language gestures as animation. Users don’t have to sign up or sign in. Applications will be available for everyone.
 
 
-**### 3.2.1 Image-to-Sound / Text Conversion Functions**
+### **3.2.1 Image-to-Sound / Text Conversion Functions**
 
 Devices must have a camera for detection. The gestures which are detected via camera, will translate to text messages. For voice message, Devices must have a voice assistant such as Google Assistant or Siri. Text messages will be converted to voice via assistants.
 
-**### 3.2.2 Text to Image Conversion Functions**
+### **3.2.2 Text to Image Conversion Functions**
 
 There will be two options for input. Users can write down as a text. Otherwise, the user can use the phone's voice assistant. After translation, output will be shown as animation on the screen. 
 
-**### 3.2.3 Common Functions**
+### **3.2.3 Common Functions**
 
 There is just one type of user. So, all functions are common
 
-**## 3.3  Performance Requirements**
+## **3.3  Performance Requirements**
 
 
 We aim that people can use it in daily life. Because of that, translation should take less than 5 second.
 
-**## 3.4  Security Requirements**
+## **3.4  Security Requirements**
 
 The security is provided using HTTPS over SSL protocol for secure communication between the client and the server. Also, secure network protocol TCP/IP protocol in SQL Server will be used.
 
-**## 3.5  Design Constraints**
+## **3.5  Design Constraints**
 
 No planning was made about that section.
 
-**## 3.6  Software System Attributes**
+## **3.6  Software System Attributes**
 
 **Functionality:** Application is designed to translate sign language to human language and human language to sign language.
 **Reliability:** Apllication will work properly for every OS system on mobile phones. 
@@ -199,7 +199,7 @@ No planning was made about that section.
 **Maintainability:** Application will be updated according to coming feedback from users and improving the word database of application. Database will be backed up monthly in case of data loss.
 
 
-**## 3.7  Other Requirements**
+## **3.7  Other Requirements**
 
 Users must have a mobile device for using the application. Applications must be installed on mobile phones. For database connection, Mobile devices have to have internet connection. Users should know basic phone usage.
 
@@ -207,7 +207,7 @@ Users must have a mobile device for using the application. Applications must be 
 ***
 
 
-**# 4.	References**
+# **4.	References**
 
 [1]	“https://standards.ieee.org/standard/830-1998.html“
 
