@@ -1,10 +1,10 @@
-**# 1. Introduction**
+# **1. Introduction**
 Sign Language has been used to express feelings, thoughts without speaking because of some diseases related to the speaking ability or lack of hearing ability which is called deafness. The Sign Language Recognition with Machine Learning provides a translation between sign language and normal language. The translated sign language can be easily converted to other languages or vice versa.
 
-**## 1.1 Purpose**
+## ** 1.1 Purpose**
 This project has been aiming to generate a useful, fast translation among sign language and normal language. The program will use machine learning to improve correctness of the translation.
 
-**## 1.2 Scope**
+## ** 1.2 Scope**
 The Software Design Description has been explaining what will be used in the project, what the system will look like. The required functions, definitions, basics of the project are explained in the report. The main structure of this project will be explained briefly in the following sections.
 
 **## 1.3 Definitions, Abbreviations, Acronyms**
