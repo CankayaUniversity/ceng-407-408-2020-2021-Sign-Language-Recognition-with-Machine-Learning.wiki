@@ -80,6 +80,7 @@ We do not use database design in this project. We will keep the data in the text
 
 ## **3.2 Hardware Architecture**
 The hardware architecture to be used in this project is client-server architecture. The client-server model describes how a server provides resources and services to one or more clients. When a client requests a connection to a server, the server can accept or deny the connection. If the connection is accepted, the server establishes and maintains a connection with the client over a specific protocol.
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sign-Language-Recognition-with-Machine-Learning/blob/main/Hardware.jpg)
 In this project, the client will make a request to the SLRWML application server and the connection will be made using the TCP / IP protocol.
 
 
