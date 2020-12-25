@@ -64,7 +64,7 @@ The following sections will be investigated through this report.
 ●	For the documentation, MS office documentation will be used.
 
 
-## **2.3 Constraints **
+## **2.3 Constraints**
 The perceiver of the computer will perceive the movement of the hand instead of perceiving face expression. 
 
 ## **2.4 Assumptions and Dependencies**
