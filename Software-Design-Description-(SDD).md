@@ -135,11 +135,11 @@ The general view of the site is shown in this section.
 
 ## **6.2	Sequence Diagrams**
 
-### 	**Text to Sign Language**
+### 	**6.2.1 Text to Sign Language**
  
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sign-Language-Recognition-with-Machine-Learning/blob/main/Sequence%20diagram(text%20to%20video).jpeg)
 
-### **Sign Language to text**
+### **6.2.2 Sign Language to text**
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sign-Language-Recognition-with-Machine-Learning/blob/main/Sequence%20diagram(video%20to%20text).jpeg)
 
