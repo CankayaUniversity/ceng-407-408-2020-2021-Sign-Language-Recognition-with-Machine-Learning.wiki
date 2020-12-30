@@ -1,6 +1,6 @@
 In this project, we aim that make life easier to deaf people. Nowadays, most of the people don’t understand what deaf people need or want.
 The program should implement:
 
-* 	Translate English or Turkish to sign language graphically
-* 	Translate sign language to English or Turkish via camera or video
+* 	Graphically translate Turkish text into sign language
+* 	Convert sign language to Turkish text with camera
 *	There should be a mobile application
