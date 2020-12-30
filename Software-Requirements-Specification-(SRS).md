@@ -53,6 +53,8 @@
 
 The first version of this document was prepared on 11 November 2020 in accordance with IEEE standards.
 
+The second version was made on December 30, 2020. Changes made 1000 datasets were updated to 100 datasets. It was decided as the speaker button instead of the microphone button.
+
 
 ***
 
