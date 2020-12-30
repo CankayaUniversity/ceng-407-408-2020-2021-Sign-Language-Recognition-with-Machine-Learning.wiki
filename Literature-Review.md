@@ -3,7 +3,7 @@
                                      {201611042,201611061,201611007,201615047}@student.cankaya.edu.tr
 
                                           Department of Computer Engineering, Çankaya University
-                                                       2 November 2020 / Version 1.0
+                                                       2 November 2020 / Version 1.1
 
 ***
 
