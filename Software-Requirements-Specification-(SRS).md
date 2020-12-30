@@ -132,7 +132,7 @@ Since SLRWML is an independent system, there is no system interface with any oth
  SLRWML has 1 user, but there are 2 different interfaces according to the users' request.
 
 Translation From Image To Sound And Text Interface
-The user interface is designed for everyone. Therefore, the interface should be simple and convenient. In this interface, there is a screen at the bottom of the screen that detects and shows the user's movements, and there is a text box that converts these movements into a written text. Next to the text box there is a microphone sign. This sign will also enable you to hear the text aloud.
+The user interface is designed for everyone. Therefore, the interface should be simple and convenient. In this interface, there is a screen at the bottom of the screen that detects and shows the user's movements, and there is a text box that converts these movements into a written text. Next to the text box there is a loudspeaker sign. This sign will also enable you to hear the text aloud.
 
 Translation from Text to Image Interface
 The user interface is designed for everyone. There is a text box in this interface where you can enter text. At the top is a screen that translates the entry in this text box into sign language.
@@ -141,7 +141,7 @@ The user interface is designed for everyone. There is a text box in this interfa
 
 **Server Side**
 
-The PC will have a 64 bit architecture. The computer will have a hard disk large enough to hold close to 1000 sign language data.
+The PC will have a 64 bit architecture. The computer will have a hard disk large enough to hold close to 100 sign language data.
 
 **Client Side**
 
@@ -151,7 +151,7 @@ Any phone or personal computer that can support any Windows environment with mou
 
 **Server Side**
 
-The developed application will be accessed using a web browser or by downloading it from the google play store. Approximately 1000 sign language information will be uploaded to a database.
+The developed application will be accessed using a web browser or by downloading it from the google play store. Approximately 100 sign language information will be uploaded to a database.
 
 **Client Side**
 
@@ -188,7 +188,7 @@ User: The user must have a smartphone or web browser with an internet connection
 
 ## **2.4  Constraints**
 
-The size of the hard disk should be close to 1000 data that the system wants to keep in memory.
+The size of the hard disk should be close to 100 data that the system wants to keep in memory.
 
 ## **2.5 Assumptions and Dependencies**
 
