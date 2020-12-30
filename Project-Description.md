@@ -4,3 +4,4 @@ The program should implement:
 * 	Graphically translate Turkish text into sign language
 * 	Convert sign language to Turkish text with camera
 *	There should be a mobile application
+*	There should be a web application
