@@ -1,1 +1,1 @@
-coming soon
+[Project Report Pdf Link](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sign-Language-Recognition-with-Machine-Learning/blob/main/407_Project%20Report_202004.pdf)
