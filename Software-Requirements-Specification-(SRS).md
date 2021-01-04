@@ -79,7 +79,7 @@ This document has been prepared to explain briefly what is the “Sign Language 
 
 ## **1.2  Scope**
 
-The sign language has been being used by the people who suffer from hearing loss. These people express themselves with a specific type of language which is called “Sign Language”.[1*] The sign language is like the other languages, each region has its own specific sign language like normal language. The common thing in sign language is that; each expression is stated with fingers and some arm movement.
+The sign language has been being used by the people who suffer from hearing loss. These people express themselves with a specific type of language which is called “Sign Language”.[1] The sign language is like the other languages, each region has its own specific sign language like normal language. The common thing in sign language is that; each expression is stated with fingers and some arm movement.
 
 The interest to sign language has been increasing with growing media. Today each TV series, news and movies have been using sign language to reach the deaf people or people who communicate with sign language. Thus, sign language stuff and similar applications have been being used widely nowadays. 
 
@@ -107,7 +107,7 @@ SLRWML	Sign Language Recognition with Machine Learning
 
 ## **1.4 References**
 
-[1*] “https://tr.wikipedia.org/wiki/İşaret_dili (Last Access : 30 November 2020)”
+[1] “https://tr.wikipedia.org/wiki/İşaret_dili (Last Access : 30 November 2020)”
 
 
 ##  **1.5  Overview**
@@ -268,7 +268,7 @@ Users must have a mobile device for using the application. Applications must be 
 
 [1]	“https://standards.ieee.org/standard/830-1998.html“
 
-	“https://www.cse.msu.edu/~cse870/IEEEXplore-SRS-template.pdf”
+[2]	“https://www.cse.msu.edu/~cse870/IEEEXplore-SRS-template.pdf”
 
 
 
