@@ -11,4 +11,3 @@
 * [Project Web Page](https://signlanguagetranslation.wordpress.com/)
 * [Software Design Description (SDD)](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sign-Language-Recognition-with-Machine-Learning/wiki/Software-Design-Description-(SDD))
 * [Project Report](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sign-Language-Recognition-with-Machine-Learning/wiki/Project-Report)
-* [Ceng 407 Presentation] (https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sign-Language-Recognition-with-Machine-Learning/blob/main/Navigation.png)
