@@ -50,20 +50,20 @@
 ***
 
 # **1. Introduction**
-Sign Language has been used to express feelings, thoughts without speaking because of some diseases related to the speaking ability or lack of hearing ability which is called deafness. The Sign Language Recognition with Machine Learning provides a translation between sign language and normal language. The translated sign language can be easily converted to other languages or vice versa.
+Sign Language has been used to express feelings, thoughts without speaking because of some diseases related to speaking ability or lack of hearing ability which is called deafness. The Sign Language Recognition with Machine Learning provides a translation between sign language and normal language. The translated sign language can be easily converted to other languages or vice versa.
 
 ## **1.1 Purpose**
-This project has been aiming to generate a useful, fast translation among sign language and normal language. The program will use machine learning to improve correctness of the translation.
+This project has been aiming to generate a useful, fast translation between sign language and normal language. The program will use machine learning to improve the correctness of the translation.
 
 ## **1.2 Scope**
 The Software Design Description has been explaining what will be used in the project, what the system will look like. The required functions, definitions, basics of the project are explained in the report. The main structure of this project will be explained briefly in the following sections.
 
 ## **1.3 Definitions, Abbreviations, Acronyms**
-●	CSV - A file format that contains strings, numbers separated with comma. - Comma(C)-Separated(S) Variables(V).
+●	CSV - A file format that contains strings, numbers separated with a comma. - Comma(C)-Separated(S) Variables(V).
 
 ●	GIF- This means Graphics Interchange Format. It is a bitmap image format.
 
-●	Machine Learning - A branch of science that deals with  perception of computers, datasets or data types to design algorithms that allow learning based on  data types. 
+●	Machine Learning - A branch of science that deals with the perception of computers, datasets, or data types to design algorithms that allow learning based on data types. 
 
 ●	Python- Python is a programming language that allows users to build programs, it is preferred by data scientists, AI programmers or similar people because of its usability.
 
@@ -75,7 +75,7 @@ The following sections will be investigated through this report.
 
 ●	In section 2, used tools in the design of the system and the purpose of usage will be investigated.
 
-●	In section 3, the architecture of system, system existence and physical location will be mentioned.
+●	In section 3, the architecture of the system, system existence, and physical location will be mentioned.
 
 ●	In section 4, the system interface will be explained.
 
@@ -106,7 +106,7 @@ The following sections will be investigated through this report.
 
 ●	For analyzing the pictures, a sort of webcam will be used.
 
-●	“OpenCV” library, “PyTorch” and “onnx” will be used also.
+●	“OpenCV” library, “PyTorch” and “onyx” will be used also.
 
 ●	Keras
 
@@ -116,7 +116,7 @@ The following sections will be investigated through this report.
 
 
 ## **2.3 Constraints**
-The perceiver of the computer will perceive the movement of the hand instead of perceiving face expression. 
+The perceiver of the computer will perceive the movement of the hand instead of perceiving facial expression. 
 
 ## **2.4 Assumptions and Dependencies**
 ●	The Sign Language will be expected as in American. Thus, other languages will not be expected from the user.
@@ -127,10 +127,10 @@ The perceiver of the computer will perceive the movement of the hand instead of 
 # **3. Architecture**
 
 ## **3.1 Software Architecture**
-We do not use database design in this project. We will keep the data in the text file with the extension 'csv' instead of database. There will be pictures other than this text file. The format of the pictures will be GIF.
+We do not use database design in this project. We will keep the data in the text file with the extension 'CSV' instead of a database. There will be pictures other than this text file. The format of the pictures will be GIF.
 
 ## **3.2 Hardware Architecture**
-The hardware architecture to be used in this project is client-server architecture. The client-server model describes how a server provides resources and services to one or more clients. When a client requests a connection to a server, the server can accept or deny the connection. If the connection is accepted, the server establishes and maintains a connection with the client over a specific protocol.
+The hardware architecture to be used in this project is a client-server architecture. The client-server model describes how a server provides resources and services to one or more clients. When a client requests a connection to a server, the server can accept or deny the connection. If the connection is accepted, the server establishes and maintains a connection with the client over a specific protocol.
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sign-Language-Recognition-with-Machine-Learning/blob/main/Hardware.jpg)
 
@@ -153,9 +153,9 @@ The general view of the site is shown in this section.
 
 ●	Users will be directed to "Home Page" by opening the application they downloaded on their android phone or by using the URL link.
 
-●	There are 2 different buttons on the homepage. The first is "Translation from image to voice/text"  and the other is "Translation from text to image" button.
+●	There are 2 different buttons on the homepage. The first is the "Translation from image to text"  and the other is the "Translation from text to image" button.
 
-●	When the "Translation from image to sound / text" button is pressed, it is directed to the desired page. This page asks for camera permission when first opened.After this permission is given, words are explained using sign language through the camera, and then the words corresponding to this sign language appear in the text box below. The user can press the loudspeaker button if they want and listen to the text box out loud.
+●	When the "Translation from image to text" button is pressed, it is directed to the desired page. This page asks for camera permission when first opened. After this permission is given, words are explained using sign language through the camera, and then the words corresponding to this sign language appear in the text box below.
 
 ●	When the "Translate from text to image" button is clicked, it is directed to the desired page. The text is written in the text box. Then, when the 'translate' button is pressed, an animation appears at the top, this animation shows the equivalence of those words in sign language.
 
@@ -170,7 +170,7 @@ The general view of the site is shown in this section.
 
  ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sign-Language-Recognition-with-Machine-Learning/blob/main/Text-to-image.png)
 
-### **5.2.3 Translation from image to sound / text**
+### **5.2.3 Translation from image to text**
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sign-Language-Recognition-with-Machine-Learning/blob/main/image-to-sound.png)
 
@@ -199,26 +199,26 @@ The general view of the site is shown in this section.
 
 
 # **7.	Dataset Design**
- This section describes the how SLRWML handle with data. In this project, we prefer that hold data in csv files instead of dataset management systems.
+ This section describes how SLRWML handles data. In this project, we prefer that hold data in CSV files instead of dataset management systems.
 
 ## **7.1 CSV File Definitions**
 
 ### **7.1.1.	Word.csv**
-This csv file builded for storing words and signs which are used in daily life constantly.
-●	WordID: Field that holds unique ID for each word.
+This CSV file built for storing words and signs which are used in daily life constantly.
+●	WordID: Field that holds a unique ID for each word.
 
 ●	Word: Field that holds Turkish words.
 
-●	Sign: Field that holds path of gif which represents sign language equivalent of word
+●	Sign: Field that holds the path of gif which represents sign language equivalent of the word
 
 
 ### **7.1.2.	Character.csv**
-This csv file builded for storing letters and numbers. The words which are not in word.csv will represent thanks to letters.
-●	CharID: Field that holds unique ID for each character.
+This CSV file built for storing letters and numbers. The words which are not in word.csv will represent thanks to letters.
+●	CharID: Field that holds a unique ID for each character.
 
 ●	Character: Field that holds numbers and letters.
 
-●	Sign: Field that holds path of gif which represents sign language equivalent of characters.
+●	Sign: Field that holds the path of gif which represents sign language equivalent of characters.
 
 
 
