@@ -147,7 +147,7 @@ The user interface is designed for everyone. There is a text box in this interfa
 
 **Server Side**
 
-The PC will have a 64-bit architecture. The computer will have a hard disk large enough to hold close to 100 sign language data.
+The PC will have a 64-bit architecture. The computer will have a hard disk large enough to hold close to 50 sign language data.
 
 **Client-Side**
 
@@ -157,7 +157,7 @@ Any phone or personal computer that can support any Windows environment with mou
 
 **Server Side**
 
-The developed application will be accessed using a web browser or by downloading it from the google play store. Approximately 100 sign language information will be uploaded to a database.
+The developed application will be accessed using a web browser or by downloading it from the google play store. Approximately 50 sign language information will be uploaded to a database.
 
 **Client-Side**
 
@@ -194,7 +194,7 @@ User: The user must have a smartphone or web browser with an internet connection
 
 ## **2.4  Constraints**
 
-The size of the hard disk should be close to 100 data that the system wants to keep in memory.
+The size of the hard disk should be close to 50 data that the system wants to keep in memory.
 
 ## **2.5 Assumptions and Dependencies**
 
