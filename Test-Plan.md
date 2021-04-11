@@ -4,7 +4,7 @@
                                      {201611042,201611061,201611007,201615047}@student.cankaya.edu.tr
 
                                           Department of Computer Engineering, Çankaya University
-                                                          11.04.2021 / Version 1.1
+                                                          11.04.2021 / Version 1.0
                                                    Advisor:  Dr. Sibel TARIYAN ÖZYER
 
 
