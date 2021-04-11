@@ -40,7 +40,7 @@ The technical thing related to the computer’s hardware will not be tested. The
 ***
 
 
-# ** 4. ITEM PASS/FAIL CRITERIA**
+# **4. ITEM PASS/FAIL CRITERIA**
 
 The working condition of the buttons will be tested without any error. The buttons must work properly, if any of the buttons will not work the test will be considered as failed criteria. The images which were taken by camera will be investigated also properly. The images must be read correctly by the software also.
 
@@ -128,7 +128,7 @@ Here list all the related test cases for this feature
 ***
 
 
-### **8. Detailed Test Cases**
+# **8. Detailed Test Cases**
 
 ## **8.1 GUI.MGC_BTN**
 
