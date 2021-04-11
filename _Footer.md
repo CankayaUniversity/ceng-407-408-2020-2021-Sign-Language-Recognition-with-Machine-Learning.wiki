@@ -118,7 +118,7 @@ It is the box where the text equivalent of the text corresponding to the sign la
 
 Here list all the related test cases for this feature
 
-![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sign-Language-Recognition-with-Machine-Learning/blob/main/test3.PNG)
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sign-Language-Recognition-with-Machine-Learning/blob/main/Testplan3.PNG)
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sign-Language-Recognition-with-Machine-Learning/blob/main/test4.PNG)
 
@@ -136,7 +136,7 @@ Here list all the related test cases for this feature
 
 ## **8.2 GUI.GMC_BTN**
 
-![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sign-Language-Recognition-with-Machine-Learning/blob/main/TEST7.PNG)
+https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sign-Language-Recognition-with-Machine-Learning/blob/main/testplan7.PNG
 
 ## **8.3 GUI.IDC_BTN**
 
