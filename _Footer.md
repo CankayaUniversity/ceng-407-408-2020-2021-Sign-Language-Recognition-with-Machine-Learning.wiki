@@ -1,4 +1,4 @@
-### **1. INTRODUCTION**
+# **1. INTRODUCTION**
 
 ## **1.1 Version Control**
 
@@ -20,19 +20,19 @@ This document will include some features that will be tested to check whether th
 ***
 
 
-### **2. FEATURES TO BE TESTED**
+# **2. FEATURES TO BE TESTED**
 
 All main functions that are mentioned at SRS and SDD documents of our project will be tested. 
 
-## 2.1 Translate Sign Language to Turkish(SLT) 
+## **2.1 Translate Sign Language to Turkish(SLT)** 
 
 This function is in charge of translating sign language to Turkish. We basically aim to translate gestures to Turkish words correctly.
 
-## 2.2 Translate Turkish to Sign Language(TSL)
+## **2.2 Translate Turkish to Sign Language(TSL)**
 
 This function is opposite of the first function. The purpose of that function is translating Turkish words to sign language graphically.
 
-### 3. FEATURES NOT TO BE TESTED
+# **3. FEATURES NOT TO BE TESTED**
 
 The technical thing related to the computer’s hardware will not be tested. The hardware features like whether the camera works or not, the computer works or not, the internet connection works properly or not and similar things will not be tested during the test case because it is out of the scope of the project.
 
@@ -40,7 +40,7 @@ The technical thing related to the computer’s hardware will not be tested. The
 ***
 
 
-### **4. ITEM PASS/FAIL CRITERIA**
+# ** 4. ITEM PASS/FAIL CRITERIA**
 
 The working condition of the buttons will be tested without any error. The buttons must work properly, if any of the buttons will not work the test will be considered as failed criteria. The images which were taken by camera will be investigated also properly. The images must be read correctly by the software also.
 
