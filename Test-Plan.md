@@ -1,3 +1,21 @@
+                                           Sign Language Recognition with Machine Learning
+                                        Test Plan, Test Design Specifications and Test Cases
+                                       Bersu OĞUZ - Öznur ÜSTÜNDAĞ - Batuhan BAYRAKTAR - Numan SÜME
+                                     {201611042,201611061,201611007,201615047}@student.cankaya.edu.tr
+
+                                          Department of Computer Engineering, Çankaya University
+                                                          11.04.2021 / Version 1.1
+                                                   Advisor:  Dr. Sibel TARIYAN ÖZYER
+
+
+***
+# **Table of Contents**
+
+
+
+***
+
+
 # **1. INTRODUCTION**
 
 ## **1.1 Version Control**
@@ -136,7 +154,7 @@ Here list all the related test cases for this feature
 
 ## **8.2 GUI.GMC_BTN**
 
-https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sign-Language-Recognition-with-Machine-Learning/blob/main/testplan7.PNG
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sign-Language-Recognition-with-Machine-Learning/blob/main/testplan7.PNG)
 
 ## **8.3 GUI.IDC_BTN**
 
