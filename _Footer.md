@@ -14,7 +14,7 @@ This document will include some features that will be tested to check whether th
 
 ## **1.4 Therminology**
 
-![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sign-Language-Recognition-with-Machine-Learning/blob/main/testplan2.PNG)
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sign-Language-Recognition-with-Machine-Learning/blob/main/test2.PNG)
 
 
 ***
@@ -132,7 +132,7 @@ Here list all the related test cases for this feature
 
 ## **8.1 GUI.MGC_BTN**
 
-![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sign-Language-Recognition-with-Machine-Learning/blob/main/TEST6.PNG)
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sign-Language-Recognition-with-Machine-Learning/blob/main/testplan6.PNG)
 
 ## **8.2 GUI.GMC_BTN**
 
