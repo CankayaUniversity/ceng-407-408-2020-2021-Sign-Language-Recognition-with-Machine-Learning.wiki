@@ -58,7 +58,7 @@ If the following conditions are satisfied, the exit criteria will be achieved.
 ***
 
 
-### **5. REFERENCES**
+#  **5. REFERENCES**
 
 [1] IS502_Group1_SRS_V2.0, December 12, 2009
 
@@ -66,11 +66,11 @@ If the following conditions are satisfied, the exit criteria will be achieved.
 ***
 
 
-### **6. TEST DESIGN SPECIFICATIONS**
+#  **6. TEST DESIGN SPECIFICATIONS**
 
 ## **6.1 Graphical User Interface (GUI)**
 
-# **6.1.1 Subfeatures to be Tested for Home Page**
+### **6.1.1 Subfeatures to be Tested for Home Page**
 
 **6.1.1.1 ‘Metinden Görüntüye Çeviri’ Button (GUI.MGC_BTN)**
 
@@ -78,7 +78,7 @@ The user should press the 'Metinden Görüntüye Çeviri' button to translate fr
 
 **6.1.1.2 ‘Görüntüden Metne Çeviri’ Button (GUI.GMC_BTN)**
 
-# **6.1.2 Subfeatures to be Tested for Translation From Text-to-Image Page**
+### **6.1.2 Subfeatures to be Tested for Translation From Text-to-Image Page**
 
 **6.1.2.1 'İşaret Dili Çevirisi' Button (GUI.IDC_BTN)**
 
@@ -96,7 +96,7 @@ The user should type the text that wants to translate into sign language in this
 
 It is the button that gives the order to translate the text entered in the text box into sign language.
 
-# **6.1.3 Subfeatures to be Tested for Translation From Image to Text Page**
+### **6.1.3 Subfeatures to be Tested for Translation From Image to Text Page**
 
 **6.1.3.1 'İşaret Dili Çevirisi' Button (GUI.IDC_BTN)**
 
@@ -114,7 +114,7 @@ It is the box where the text equivalent of the text corresponding to the sign la
 ***
 
 
-### **7. Test Cases**
+# **7. Test Cases**
 
 Here list all the related test cases for this feature
 
