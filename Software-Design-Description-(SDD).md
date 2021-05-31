@@ -132,7 +132,7 @@ We do not use database design in this project. We will keep the data in the text
 ## **3.2 Hardware Architecture**
 The hardware architecture to be used in this project is a client-server architecture. The client-server model describes how a server provides resources and services to one or more clients. When a client requests a connection to a server, the server can accept or deny the connection. If the connection is accepted, the server establishes and maintains a connection with the client over a specific protocol.
 
-![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sign-Language-Recognition-with-Machine-Learning/blob/main/Hardware.jpg)
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sign-Language-Recognition-with-Machine-Learning/blob/main/Sdd-img/Hardware.jpg)
 
 In this project, the client will make a request to the SLRWML application server and the connection will be made using the TCP / IP protocol.
 
@@ -149,7 +149,8 @@ The general view of the site is shown in this section.
 
 ## **5.1	Navigation**
 
-![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sign-Language-Recognition-with-Machine-Learning/blob/main/Navigation.png)
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sign-Language-Recognition-with-Machine-Learning/blob/main/Sdd-img/Navigation.png)
 
 ●	Users will be directed to "Home Page" by opening the application they downloaded on their android phone or by using the URL link.
 
@@ -164,15 +165,15 @@ The general view of the site is shown in this section.
 
 ### **5.2.1 Home Page**
 
- ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sign-Language-Recognition-with-Machine-Learning/blob/main/Home%20page.png)
+ ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sign-Language-Recognition-with-Machine-Learning/blob/main/Sdd-img/Home%20page.png)
 
 ### **5.2.2 Translation from text to image page**
 
- ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sign-Language-Recognition-with-Machine-Learning/blob/main/Text-to-image.png)
+ ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sign-Language-Recognition-with-Machine-Learning/blob/main/Sdd-img/Text-to-image.png)
 
 ### **5.2.3 Translation from image to text**
 
-![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sign-Language-Recognition-with-Machine-Learning/blob/main/image-to-sound.png)
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sign-Language-Recognition-with-Machine-Learning/blob/main/Sdd-img/image-to-sound.png)
 
 ***
 
@@ -181,18 +182,18 @@ The general view of the site is shown in this section.
 
 ## **6.1	Use Case**
  
-![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sign-Language-Recognition-with-Machine-Learning/blob/main/Use%20Case%20Diagram.jpeg)
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sign-Language-Recognition-with-Machine-Learning/blob/main/Sdd-img/Use%20Case%20Diagram.jpeg)
 
 
 ## **6.2	Sequence Diagrams**
 
 ### 	**6.2.1 Text to Sign Language**
  
-![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sign-Language-Recognition-with-Machine-Learning/blob/main/Sequence%20diagram(text%20to%20video).jpeg)
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sign-Language-Recognition-with-Machine-Learning/blob/main/Sdd-img/Sequence%20diagram(text%20to%20video).jpeg)
 
 ### **6.2.2 Sign Language to text**
 
-![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sign-Language-Recognition-with-Machine-Learning/blob/main/Sequence%20diagram(video%20to%20text).jpeg)
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sign-Language-Recognition-with-Machine-Learning/blob/main/Sdd-img/Sequence%20diagram(video%20to%20text).jpeg)
 
 
 ***
