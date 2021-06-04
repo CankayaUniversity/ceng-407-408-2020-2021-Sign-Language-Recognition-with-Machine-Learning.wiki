@@ -12,12 +12,42 @@
 
 ***
 # **Table of Contents**
-1. [Literature Review](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sign-Language-Recognition-with-Machine-Learning/wiki/Project-Report-%28CENG408%29/_edit#literature-review)
-* [Abstract](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sign-Language-Recognition-with-Machine-Learning/wiki/Project-Report-%28CENG408%29/_edit#abstract)
-* [Öz](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sign-Language-Recognition-with-Machine-Learning/wiki/Project-Report-%28CENG408%29/_edit#%C3%96z)
-* [Introduction](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sign-Language-Recognition-with-Machine-Learning/wiki/Project-Report-%28CENG408%29/_edit#1-introduction)
-* [Related Work](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sign-Language-Recognition-with-Machine-Learning/wiki/Project-Report-%28CENG408%29/_edit#2-related-work)
-    * 
+* [Literature Review](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sign-Language-Recognition-with-Machine-Learning/wiki/Project-Report-%28CENG408%29/_edit#literature-review)
+  * [Abstract](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sign-Language-Recognition-with-Machine-Learning/wiki/Project-Report-%28CENG408%29/_edit#abstract)
+  * [Öz](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sign-Language-Recognition-with-Machine-Learning/wiki/Project-Report-%28CENG408%29/_edit#%C3%96z)
+  * [Introduction](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sign-Language-Recognition-with-Machine-Learning/wiki/Project-Report-%28CENG408%29/_edit#1-introduction)
+  * [Related Work](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sign-Language-Recognition-with-Machine-Learning/wiki/Project-Report-%28CENG408%29/_edit#2-related-work)
+  * [Sign Language Translator Using Machine Learning](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sign-Language-Recognition-with-Machine-Learning/wiki/Project-Report-%28CENG408%29/_edit#3-sign-language-translator-using-machine-learning)
+  * [Conclusion](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sign-Language-Recognition-with-Machine-Learning/wiki/Project-Report-%28CENG408%29/_edit#4-conclusion)
+* [Software Requirements Specification (SRS)](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sign-Language-Recognition-with-Machine-Learning/wiki/Project-Report-%28CENG408%29/_edit#software-requirements-specification-srs)
+  * [Change History](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sign-Language-Recognition-with-Machine-Learning/wiki/Project-Report-%28CENG408%29/_edit#change-history)
+  * [Preface](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sign-Language-Recognition-with-Machine-Learning/wiki/Project-Report-%28CENG408%29/_edit#preface)
+  * [Introduction](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sign-Language-Recognition-with-Machine-Learning/wiki/Project-Report-%28CENG408%29/_edit#1introduction)
+  * [Overall Description](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sign-Language-Recognition-with-Machine-Learning/wiki/Project-Report-%28CENG408%29/_edit#2overall-description)
+  * [Specific Requirements](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sign-Language-Recognition-with-Machine-Learning/wiki/Project-Report-%28CENG408%29/_edit#3specific-requirements)
+* [Software Design Description (SDD)](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sign-Language-Recognition-with-Machine-Learning/wiki/Project-Report-%28CENG408%29/_edit#software-design-description-sdd)
+  * [Introduction](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sign-Language-Recognition-with-Machine-Learning/wiki/Project-Report-%28CENG408%29/_edit#1-introduction-1)
+  * [Design Considerations](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sign-Language-Recognition-with-Machine-Learning/wiki/Project-Report-%28CENG408%29/_edit#2-design-considerations)
+  * [Architecture](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sign-Language-Recognition-with-Machine-Learning/wiki/Project-Report-%28CENG408%29/_edit#3-architecture)
+  * [System Interfaces](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sign-Language-Recognition-with-Machine-Learning/wiki/Project-Report-%28CENG408%29/_edit#4-system-interfaces)
+  * [User Interface Design](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sign-Language-Recognition-with-Machine-Learning/wiki/Project-Report-%28CENG408%29/_edit#5-user-interface-design)
+  * [Process Design](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sign-Language-Recognition-with-Machine-Learning/wiki/Project-Report-%28CENG408%29/_edit#6-process-design)
+  * [Dataset Design](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sign-Language-Recognition-with-Machine-Learning/wiki/Project-Report-%28CENG408%29/_edit#7dataset-design)
+* [Test Plan and Results](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sign-Language-Recognition-with-Machine-Learning/wiki/Project-Report-%28CENG408%29/_edit#test-plan-and-results)
+  * [Introduction](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sign-Language-Recognition-with-Machine-Learning/wiki/Project-Report-%28CENG408%29/_edit#1-introduction-2)
+  * [Features to be Tested](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sign-Language-Recognition-with-Machine-Learning/wiki/Project-Report-%28CENG408%29/_edit#2-features-to-be-tested)
+  * [Features not to be Tested](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sign-Language-Recognition-with-Machine-Learning/wiki/Project-Report-%28CENG408%29/_edit#3-features-not-to-be-tested)
+  * [Item Pass/Fail Criteria](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sign-Language-Recognition-with-Machine-Learning/wiki/Project-Report-%28CENG408%29/_edit#4-item-passfail-criteria)
+  * [Test Design Secifications](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sign-Language-Recognition-with-Machine-Learning/wiki/Project-Report-%28CENG408%29/_edit#6-test-design-specifications)
+  * [Test Cases](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sign-Language-Recognition-with-Machine-Learning/wiki/Project-Report-%28CENG408%29/_edit#7-test-cases)
+  * [Detailed Test Cases](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sign-Language-Recognition-with-Machine-Learning/wiki/Project-Report-%28CENG408%29/_edit#8-detailed-test-cases)
+  * [Test Results](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sign-Language-Recognition-with-Machine-Learning/wiki/Project-Report-%28CENG408%29/_edit#9-test-results)
+  * [Summary of Test Results](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sign-Language-Recognition-with-Machine-Learning/wiki/Project-Report-%28CENG408%29/_edit#10-summary-of-test-results)
+  * [Exit Criteria](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sign-Language-Recognition-with-Machine-Learning/wiki/Project-Report-%28CENG408%29/_edit#11-exit-criteria)
+  * [Conclusion](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sign-Language-Recognition-with-Machine-Learning/wiki/Project-Report-%28CENG408%29/_edit#conclusion)
+  * [References](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sign-Language-Recognition-with-Machine-Learning/wiki/Project-Report-%28CENG408%29/_edit#references)
+
+ 
 
 ***
 
