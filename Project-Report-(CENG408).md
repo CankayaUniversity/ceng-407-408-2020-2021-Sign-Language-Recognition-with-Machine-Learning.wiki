@@ -658,3 +658,23 @@ We tested 10 cases and all of them executed successfully.
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sign-Language-Recognition-with-Machine-Learning/blob/main/Test-img/Test20.png)
 
 We tested 10 cases and all of them executed successfully.
+
+***
+# **References**
+[1] "Akmeliawati, R., Ooi, M. P. L., & Kuang, Y. C. (2007, May). Real-time Malaysian sign language translation using color segmentation and neural network. In Instrumentation and Measurement Technology Conference Proceedings, 2007. IMTC 2007. IEEE (pp. 1-6). IEEE"
+https://ieeexplore.ieee.org/document/4258110
+
+[2] "Liang, R. H., & Ouhyoung, M. (1998, April). A real-time continuous gesture recognition system for sign language. In Automatic Face and Gesture Recognition, 1998. Proceedings. Third IEEE International Conference on (pp. 558-567). IEEE."
+https://ieeexplore.ieee.org/document/671007/authors#authors
+
+[3] "Zhang, L. G., Chen, Y., Fang, G., Chen, X., & Gao, W. (2004, October). A vision-based sign language recognition system using tied-mixture density HMM. In Proceedings of the 6th international conference on Multimodal interfaces (pp. 198- 204). ACM" https://www.researchgate.net/publication/221052241_A_vision-based_sign_language_recognition_system_using_tied-mixture_density_HMM
+
+[4] "Kishore, P. V. V., & Kumar, P. R. (2012). A video-based Indian Sign Language Recognition System (INSLR) using wavelet transform and fuzzy logic. International Journal of Engineering and Technology, 4(5),537."
+https://www.researchgate.net/publication/269839692_A_Video_Based_Indian_Sign_Language_Recognition_System_INSLR_Using_Wavelet_Transform_and_Fuzzy_Logic
+
+[1] “https://standards.ieee.org/standard/830-1998.html“
+
+[2] “https://www.cse.msu.edu/~cse870/IEEEXplore-SRS-template.pdf”
+●	Sketching Graph Tool - https://www.lucidchart.com/
+
+●	IEEE SDD Description - http://cengproject.cankaya.edu.tr/wp-content/uploads/sites/10/2017/12/SDD-ieee-1016-2009.pdf
