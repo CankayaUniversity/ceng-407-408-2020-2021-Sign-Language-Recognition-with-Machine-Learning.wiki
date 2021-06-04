@@ -584,47 +584,47 @@ If the following conditions are satisfied, the exit criteria will be achieved.
 ***
 
 
-#  **6. TEST DESIGN SPECIFICATIONS**
+#  **5. TEST DESIGN SPECIFICATIONS**
 
-## **6.1 Graphical User Interface (GUI)**
+## **5.1 Graphical User Interface (GUI)**
 
-### **6.1.1 Subfeatures to be Tested for Home Page**
+### **5.1.1 Subfeatures to be Tested for Home Page**
 
-**6.1.1.1 ‘Metinden Görüntüye Çeviri’ Button (GUI.MGC_BTN)**
+**5.1.1.1 ‘Metinden Görüntüye Çeviri’ Button (GUI.MGC_BTN)**
 
 The user should press the 'Metinden Görüntüye Çeviri' button to translate from written language to sign language. Thus, it is directed to the page where the translation will be made.
 
-**6.1.1.2 ‘Görüntüden Metne Çeviri’ Button (GUI.GMC_BTN)**
+**5.1.1.2 ‘Görüntüden Metne Çeviri’ Button (GUI.GMC_BTN)**
 
-### **6.1.2 Subfeatures to be Tested for Translation From Text-to-Image Page**
+### **5.1.2 Subfeatures to be Tested for Translation From Text-to-Image Page**
 
-**6.1.2.1 'İşaret Dili Çevirisi' Button (GUI.IDC_BTN)**
+**5.1.2.1 'İşaret Dili Çevirisi' Button (GUI.IDC_BTN)**
 
 When the user presses the 'İşaret Dili Çevirisi' text at the top of the page, it returns to the home page.
 
-**6.1.2.2 Data Screen Showing Sign Language (GUI.DS)**
+**5.1.2.2 Data Screen Showing Sign Language (GUI.DS)**
 
 The screen here is the one where the sign language corresponding to the text entered by the user is displayed.
 
-**6.1.2.3 Text Box to Enter Text (GUI.TBE_BTN)**
+**5.1.2.3 Text Box to Enter Text (GUI.TBE_BTN)**
 
 The user should type the text that wants to translate into sign language in this box.
 
-**6.1.2.4 ‘Çevir’ Button (GUI.CB_BTN)**
+**5.1.2.4 ‘Çevir’ Button (GUI.CB_BTN)**
 
 It is the button that gives the order to translate the text entered in the text box into sign language.
 
-### **6.1.3 Subfeatures to be Tested for Translation From Image to Text Page**
+### **5.1.3 Subfeatures to be Tested for Translation From Image to Text Page**
 
-**6.1.3.1 'İşaret Dili Çevirisi' Button (GUI.IDC_BTN)**
+**5.1.3.1 'İşaret Dili Çevirisi' Button (GUI.IDC_BTN)**
 
 When the user presses the 'İşaret Dili Çevirisi' text at the top of the page, it returns to the home page.
 
-**6.1.3.2 The Screen That Takes the Webcam View (GUI.SWV)**
+**5.1.3.2 The Screen That Takes the Webcam View (GUI.SWV)**
 
 It is the screen where hand movements corresponding to the sign language are detected by the camera.
 
-**6.1.3.3 Text Box to Showing Text (GUI.TBS_BTN)**
+**5.1.3.3 Text Box to Showing Text (GUI.TBS_BTN)**
 
 It is the box where the text equivalent of the text corresponding to the sign language is displayed.
 
@@ -632,7 +632,7 @@ It is the box where the text equivalent of the text corresponding to the sign la
 ***
 
 
-# **7. Test Cases**
+# **6. Test Cases**
 
 Here list all the related test cases for this feature
 
@@ -646,57 +646,57 @@ Here list all the related test cases for this feature
 ***
 
 
-# **8. Detailed Test Cases**
+# **7. Detailed Test Cases**
 
-## **8.1 GUI.MGC_BTN**
+## **7.1 GUI.MGC_BTN**
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sign-Language-Recognition-with-Machine-Learning/blob/main/Test-img/testplan6.PNG)
 
-## **8.2 GUI.GMC_BTN**
+## **7.2 GUI.GMC_BTN**
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sign-Language-Recognition-with-Machine-Learning/blob/main/Test-img/testplan7.PNG)
 
-## **8.3 GUI.IDC_BTN**
+## **7.3 GUI.IDC_BTN**
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sign-Language-Recognition-with-Machine-Learning/blob/main/Test-img/test9.PNG)
 
-## **8.4 GUI.DS**
+## **7.4 GUI.DS**
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sign-Language-Recognition-with-Machine-Learning/blob/main/Test-img/test10.PNG)
 
-## **8.5 GUI.TBE_BTN**
+## **7.5 GUI.TBE_BTN**
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sign-Language-Recognition-with-Machine-Learning/blob/main/Test-img/testplan11.PNG)
 
-## **8.6 GUI.CB_BTN**
+## **7.6 GUI.CB_BTN**
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sign-Language-Recognition-with-Machine-Learning/blob/main/Test-img/testplan12.PNG)
 
-## **8.7 GUI.IDC_BTN**
+## **7.7 GUI.IDC_BTN**
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sign-Language-Recognition-with-Machine-Learning/blob/main/Test-img/test13.PNG)
 
-## **8.8 GUI.SWV**
+## **7.8 GUI.SWV**
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sign-Language-Recognition-with-Machine-Learning/blob/main/Test-img/test14.PNG)
 
-## **8.9 GUI.TBS_BTN**
+## **7.9 GUI.TBS_BTN**
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sign-Language-Recognition-with-Machine-Learning/blob/main/Test-img/test15.PNG)
 
-# **9. Test Results**
+# **8. Test Results**
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sign-Language-Recognition-with-Machine-Learning/blob/main/Test-img/Test16.png)
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sign-Language-Recognition-with-Machine-Learning/blob/main/Test-img/Test17.png)
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sign-Language-Recognition-with-Machine-Learning/blob/main/Test-img/Test18.png)
 
-# **10. Summary of Test Results**
+# **9. Summary of Test Results**
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sign-Language-Recognition-with-Machine-Learning/blob/main/Test-img/Test19.png)
 
 We tested 10 cases and all of them executed successfully.
 
-# **11. Exit Criteria**
+# **10. Exit Criteria**
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sign-Language-Recognition-with-Machine-Learning/blob/main/Test-img/Test20.png)
 
 We tested 10 cases and all of them executed successfully.
