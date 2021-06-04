@@ -170,10 +170,6 @@ ML	Machine Learning
 SLRWML	Sign Language Recognition with Machine Learning
 
 
-## **1.4 References**
-
-[1] “https://tr.wikipedia.org/wiki/İşaret_dili (Last Access: 30 November 2020)”
-
 
 ##  **1.5  Overview**
 
@@ -710,3 +706,5 @@ https://www.researchgate.net/publication/269839692_A_Video_Based_Indian_Sign_Lan
 [11] https://www.youtube.com/watch?v=2hM5viLMJpA
 
 [12] https://github.com/nicknochnack
+
+[13] “https://tr.wikipedia.org/wiki/İşaret_dili (Last Access: 30 November 2020)”
