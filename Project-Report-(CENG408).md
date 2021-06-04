@@ -12,12 +12,18 @@
 
 ***
 # **Table of Contents**
-
+1. [Literature Review](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sign-Language-Recognition-with-Machine-Learning/wiki/Project-Report-%28CENG408%29/_edit#literature-review)
+* [Abstract](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sign-Language-Recognition-with-Machine-Learning/wiki/Project-Report-%28CENG408%29/_edit#abstract)
+* [Öz](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sign-Language-Recognition-with-Machine-Learning/wiki/Project-Report-%28CENG408%29/_edit#%C3%96z)
+* [Introduction](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sign-Language-Recognition-with-Machine-Learning/wiki/Project-Report-%28CENG408%29/_edit#1-introduction)
+* [Related Work](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sign-Language-Recognition-with-Machine-Learning/wiki/Project-Report-%28CENG408%29/_edit#2-related-work)
+    * 
 
 ***
 
 # **Literature Review**
 # **Abstract**
+
 
 After the 2010s, technological developments focused on artificial intelligence and machine learning. Despite this, technologies that help people with disabilities have not improved as much as other technologies. They should have the same opportunity as other people. This project aims to bring deaf people closer to other people. Sign language is very important for communication. According to the project, Deaf people use that application to translate what they want to say to Turkish. In addition to that, people who need to communicate with deaf people also want that translation. The other usage of that technology is easy writing like what voice assistants do. Using sign language, users can easily send messages.
 In order to help programmers, videos explaining how the project works, open-source code, and libraries used are shared in the literature. This article aims to summarize the literature and research of previous projects that were the subject of this project. We also examine machine learning and artificial intelligence science literature to evaluate how to work in this field.
@@ -552,14 +558,6 @@ If the following conditions are satisfied, the exit criteria will be achieved.
 ***
 
 
-#  **5. REFERENCES**
-
-[1] IS502_Group1_SRS_V2.0, December 12, 2009
-
-
-***
-
-
 #  **6. TEST DESIGN SPECIFICATIONS**
 
 ## **6.1 Graphical User Interface (GUI)**
@@ -678,6 +676,13 @@ We tested 10 cases and all of them executed successfully.
 We tested 10 cases and all of them executed successfully.
 
 ***
+# Conclusion
+This document is a full review of the sign language with machine learning project. We started our project by examining similar examples made in the past. With all these researches, we found the shortcomings of the projects and tried to complete them in our own project. First of all, we decided on the platform of our project. This project is a web-based project. We explored methods for image processing and deep learning. The requirements we set beforehand during the construction of the project have changed. We took the sign language pictures that we will use in the deep learning side of our project. We researched sign language animations for text-to-image translation. Since the number of data we set before exceeds the power of our computer, we reduced the number of data. Thus, we obtained more accurate results. While we were going to use Django web framework for web design, we used React web framework, which is more suitable for our project and because Tensorflow connection is easier. We have kept our interfaces simple to offer a more understandable interface to the users, but the background structures of this project are quite complex. We distributed the React application made after the development of the project to GitHub pages. The construction of our project took 4 months. We found the errors we detected in the first version and edited and shared them in the final version.
+
+All in all, this project has been a useful project for deaf people and those trying to communicate with them. We had to keep our dataset limited due to the resources we have, but we can expand our dataset in the future after we improve the conditions we have. Thus, deaf people have access to more words.
+
+***
+
 # **References**
 [1] "Akmeliawati, R., Ooi, M. P. L., & Kuang, Y. C. (2007, May). Real-time Malaysian sign language translation using color segmentation and neural network. In Instrumentation and Measurement Technology Conference Proceedings, 2007. IMTC 2007. IEEE (pp. 1-6). IEEE"
 https://ieeexplore.ieee.org/document/4258110
@@ -697,3 +702,11 @@ https://www.researchgate.net/publication/269839692_A_Video_Based_Indian_Sign_Lan
 [7] Sketching Graph Tool - https://www.lucidchart.com/
 
 [8] IEEE SDD Description - http://cengproject.cankaya.edu.tr/wp-content/uploads/sites/10/2017/12/SDD-ieee-1016-2009.pdf
+
+[9] IS502_Group1_SRS_V2.0, December 12, 2009
+
+[10] https://www.youtube.com/watch?v=pDXdlXlaCco
+
+[11] https://www.youtube.com/watch?v=2hM5viLMJpA
+
+[12] https://github.com/nicknochnack
