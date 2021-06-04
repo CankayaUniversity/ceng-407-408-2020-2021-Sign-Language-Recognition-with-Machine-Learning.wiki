@@ -53,11 +53,11 @@
 
 The first version of this document was prepared on 11 November 2020 in accordance with IEEE standards.
 
-The second version was made on December 30, 2020. Changes made 1000 datasets were updated to 100 datasets. It was decided as the speaker button instead of the microphone button.
+The second version was made on December 30, 2020. Changes made to 1000 datasets were updated to 100 datasets. It was decided as the speaker button instead of the microphone button.
 
-The third version was made on March 28, 2021. Changes made 100 datasets were updated to 50 datasets. It was decided as no button for voice assistant. Changes made mobile to a device which has an internet connection. 
+The third version was made on March 28, 2021. Changes made to 100 datasets were updated to 50 datasets. It was decided as no button for voice assistant. Changes made mobile to a device that has an internet connection. 
 
-
+The last version was made on June 04, 2021. Changes made to 50 datasets were updated to 25 datasets. The limitations are added. Grammar and format errors are fixed.
 
 
 ***
@@ -96,11 +96,9 @@ The objectives of the project are:
 
 •	To do the conversion as much as faster.
 
-•	To do conversion truly, namely, it has to ignore expression not related with sign language-gestures-
+•	To do conversion truly, namely, it has to ignore expression not related to sign language gestures
 
-•	To generate meaningful sentences rather than putting all words side by side.
-
-•	To store user's type of speaking and understand words easily from person speaking
+•	To store the user's type of speaking and understand words easily from the text.
 
 ## **1.3  Definitions, Abbreviations, Acronyms**
 
@@ -128,7 +126,7 @@ This section describes the requirements for SLRWML. To be easy to understand, th
 
 ## **2.1  Product Perspective**
 
-SLRWML is an application that has both a web interface and an app interface.
+SLRWML is an application that has a web interface.
 ### **2.1.1 External System Interfaces**
 
 Since SLRWML is an independent system, there is no system interface with any other system.
@@ -137,8 +135,8 @@ Since SLRWML is an independent system, there is no system interface with any oth
 
  SLRWML has 1 user, but there are 2 different interfaces according to the users' request.
 
-Translation From Image To Sound And Text Interface
-The user interface is designed for everyone. Therefore, the interface should be simple and convenient. In this interface, there is a screen at the bottom of the screen that detects and shows the user's movements, and there is a text box that converts these movements into a written text. Next to the text box, there is a loudspeaker sign. This sign will also enable you to hear the text aloud.
+Translation From Image To Text Interface
+The user interface is designed for everyone. Therefore, the interface should be simple and convenient. In this interface, there is a screen at the bottom of the screen that detects and shows the user's movements, and there is a text box that converts these movements into a written text.
 
 Translation from Text to Image Interface
 The user interface is designed for everyone. There is a text box in this interface where you can enter text. At the top is a screen that translates the entry in this text box into sign language.
@@ -147,17 +145,17 @@ The user interface is designed for everyone. There is a text box in this interfa
 
 **Server Side**
 
-The PC will have a 64-bit architecture. The computer will have a hard disk large enough to hold close to 50 sign language data.
+The PC will have a 64-bit architecture. The computer will have a hard disk large enough to hold close to 20 sign language data.
 
 **Client-Side**
 
-Any phone or personal computer that can support any Windows environment with mouse support or run on android devices is acceptable.
+Any personal computer that can support any Windows environment with mouse support or run on android devices is acceptable.
 
 ### **2.1.4 Software Interfaces**
 
 **Server Side**
 
-The developed application will be accessed using a web browser or by downloading it from the google play store. Approximately 50 sign language information will be uploaded to a database.
+The developed application will be accessed using a web browser. Approximately 20 sign language information will be uploaded to a database.
 
 **Client-Side**
 
@@ -176,8 +174,8 @@ SLWML will not use any additional resources. The user's computer running the web
 The SLRWML operations that users need are explained below.
 
 
-• Users will first see 2 different translation options. These are image-to-sound / text translation and image-to-text translation. By choosing one of these options, they will be directed to the relevant page.
-• On the image-to-audio and text-to-text translation page, the user shows the words they want to tell in sign language and the computer detects it, then translates the detected word into text and displays it in the text box. Optionally, the texts in the text box can be translated into sound and listened.
+• Users will first see 2 different translation options. These are image-to-text translation and image-to-text translation. By choosing one of these options, they will be directed to the relevant page.
+• On the image-to-text translation page, the user shows the words they want to tell in sign language and the computer detects it, then translates the detected word into text and displays it in the text box.
 
 • On the text-to-image translation page, users type the word they want to tell in the text box. Then, the sign language equivalent of this word is projected as an animation on the display screen.
 
@@ -190,11 +188,15 @@ User: Chooses what kind of translation he wants to do, then writes or displays t
 ## **2.3  User Characteristics**
 
 There will be 1 types of users: 
-User: The user must have a smartphone or web browser with an internet connection in order to use the SLRWML website. It also needs an android phone with an internet connection in order to use SLRWML's application.
+User: The user must have a web browser with an internet connection in order to use the SLRWML website.
 
 ## **2.4  Constraints**
 
-The size of the hard disk should be close to 50 data that the system wants to keep in memory.
+* The size of the hard disk should be close to 25 data that the system wants to keep in memory.
+For image to text translation, there is 6 words which are "güzel", "evet", "sıkılmak", "cevap", "seni seviyorum", "beş".
+For text to image translation, there is 18 words which are "ben", "sen", "bugün", "cevap", "çengel", "deli", "demokrasi", "gerekli", "güney", "hoşçakal", "iki", "kirli", "işaret dili öğreniyorum", "merhaba", "rapor", "seni seviyorum", "üç", "yumruk".
+* For the image to text translation, there is a delay nearly 15 seconds after camera opening because of the system delay.
+* To obtain a good result, the background should be white and the user should wear long sleeve black clothes.
 
 ## **2.5 Assumptions and Dependencies**
 
@@ -220,13 +222,13 @@ There are no external interfaces for this system.
 Assuming there is a pre-existing database of Turkish word and sign language gestures as animation. Users don’t have to sign up or sign in. Applications will be available for everyone.
 
 
-### **3.2.1 Image-to-Sound / Text Conversion Functions**
+### **3.2.1 Image-to-Text Conversion Functions**
 
-Devices must have a camera for detection. The gestures which are detected via camera will translate to text messages. For voice messages, Devices must have a voice assistant such as Google Assistant or Siri. Text messages will be converted to voice via assistants.
+Devices must have a camera for detection. The gestures which are detected via camera will translate to text messages.
 
 ### **3.2.2 Text to Image Conversion Functions**
 
-There will be two options for input. Users can write it down as text. Otherwise, the user can use the phone's voice assistant. After translation, the output will be shown as animation on the screen. 
+Users can write it down as text for input. After translation, the output will be shown as animation on the screen. 
 
 ### **3.2.3 Common Functions**
 
@@ -248,15 +250,25 @@ No planning was made about that section.
 ## **3.6  Software System Attributes**
 
 **Functionality:** Application is designed to translate sign language to human language and human language to sign language.
+
 **Reliability:** Application will work properly on computers. 
-**Security: **Users are not allowed to reach the database directly, so data will be saved in this way. User information will not share with 3th party applications.
+
+**Security:** Users are not allowed to reach the database directly, so data will be saved in this way. User information will not share with 3th party applications.
+
 **Safety:** Safety will be covered by using TCP/IP on the network side.
+
 **Performance:** Translation should take less than 5 seconds.
+
 **Flexibility:** Responsive web design (RWD) will be used in GUI design. RWD is an approach that makes web pages render well on a variety of devices and window or screen sizes.
+
 **Scalability:** Application is designed to cover the needs of all users.
-**Portability: **The system works on all operating systems.
+
+**Portability:** The system works on all operating systems.
+
 **Availability:** As long as there is access to the internet, there will be access to the application without any interrupts.
+
 **Usability:** GUI will be designed to make users comfortable and familiar with the application. Every type of human can easily use applications. GUI will be mapped according to that. 
+
 **Maintainability:** Application will be updated according to coming feedback from users and improving the word database of application. The database will be backed up monthly in case of data loss.
 
 
