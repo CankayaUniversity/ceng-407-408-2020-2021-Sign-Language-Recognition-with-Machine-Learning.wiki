@@ -1,7 +1,20 @@
-                                ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sign-Language-Recognition-with-Machine-Learning/blob/main/logo.png)
 
 
+                                          Sign Language Recognition with Machine Learning
+                                                        Final Project Report
+                                       Bersu OĞUZ - Öznur ÜSTÜNDAĞ - Batuhan BAYRAKTAR - Numan SÜME
+                                     {201611042,201611061,201611007,201615047}@student.cankaya.edu.tr
 
+
+                                          Department of Computer Engineering, Çankaya University
+                                                       25 December 2020 / Version 1.1
+
+
+***
+# **Table of Contents**
+
+
+***
 
 # **Literature Review**
 # **Abstract**
