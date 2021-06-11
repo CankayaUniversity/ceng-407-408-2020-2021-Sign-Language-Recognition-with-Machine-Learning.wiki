@@ -17,5 +17,5 @@
 * [Final Project Version-1 (Google Drive Link)](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sign-Language-Recognition-with-Machine-Learning/wiki/Final-Project-Version-(Google-Driver-Link))
 * [Installation guide & User Manual](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sign-Language-Recognition-with-Machine-Learning/blob/87e4b2c2fb3193576b1c31a92840c2f388d35c59/SIGN%20LANGUAGE%20RECOGNATION%20USER%20MANUEL.pdf)
 * [Project Report 408](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sign-Language-Recognition-with-Machine-Learning/wiki/Project-Report-(CENG408))
-[Final Project Report PDF Link](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sign-Language-Recognition-with-Machine-Learning/blob/main/408_Project%20Report_202004.pdf)
+* [Final Project Report PDF Link](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sign-Language-Recognition-with-Machine-Learning/blob/main/408_Project%20Report_202004.pdf)
 
