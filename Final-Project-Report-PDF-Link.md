@@ -1,0 +1,1 @@
+https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sign-Language-Recognition-with-Machine-Learning/blob/main/408_Project%20Report_202004.pdf
